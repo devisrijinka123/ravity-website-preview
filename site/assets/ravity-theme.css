@@ -1,0 +1,167 @@
+/*
+ * Ravity brand theme
+ * Loaded last on every page. Brand tokens live in style.css :root:
+ *   navy  #0D1B2A / #101B3C   magenta #E3136B / #EC0F7C   teal #0D9488 / #00D3CF
+ *   type  Manrope (self-hosted, fonts/manrope.woff2)
+ * Edit the tokens below to retune the whole site.
+ */
+:root {
+  --accent-hover: #c40f5b;
+  --accent-soft: #fde7f0;
+  --radius: 12px;
+  --glow: 0 10px 30px -10px rgba(227, 19, 107, 0.55);
+}
+
+/* ---------- Type ---------- */
+body {
+  letter-spacing: -0.01em;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+h3,
+h4 {
+  font-weight: 600;
+}
+.hero .hero-title {
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* Section labels: Ravity deck style — bold caps, magenta, gradient tick */
+.kicker {
+  font: 700 12px/1.45 Inter, sans-serif;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+.invert .kicker,
+footer .kicker,
+.cta .kicker {
+  color: #ff5ea0;
+}
+.kicker:before {
+  width: 22px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--grad);
+  transform: none;
+}
+
+/* ---------- Buttons ---------- */
+.btn,
+.dark-btn,
+.mast .btn,
+.overlay:not(.scrolled, .menu-open) .mast .btn {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 650;
+  box-shadow: var(--glow);
+}
+.btn:hover,
+.dark-btn:hover,
+.mast .btn:hover,
+.overlay:not(.scrolled, .menu-open) .mast .btn:hover {
+  background: var(--accent-hover);
+  color: #fff;
+  box-shadow: 0 14px 34px -10px rgba(227, 19, 107, 0.7);
+}
+.ghost,
+.text-link,
+.sign-in {
+  font-weight: 600;
+}
+.text-link:hover,
+.ghost:hover {
+  color: var(--accent);
+}
+.invert .text-link:hover,
+.invert .ghost:hover,
+.hero .ghost:hover {
+  color: var(--cyan);
+}
+.round {
+  transition:
+    border-color 0.2s,
+    color 0.2s,
+    background 0.2s;
+}
+.round:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- Accessibility states ---------- */
+:focus-visible {
+  outline: 3px solid var(--accent);
+}
+::selection {
+  background: #ffc2da;
+  color: var(--navy);
+}
+
+/* ---------- Hero ---------- */
+.hero .copy p {
+  color: #d3dbe6;
+}
+.hero:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--grad);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ---------- Numbers: gradient figures as in the corporate deck ---------- */
+.stats b {
+  display: inline-block;
+  font-weight: 750;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.stats > div {
+  border-top: 2px solid var(--line);
+}
+
+/* ---------- Cards, frames and media ---------- */
+.walk-frame,
+.walk-preview,
+.impact img,
+.menu-thumbnail {
+  border-radius: var(--radius);
+}
+
+/* ---------- Closing call to action and footer ---------- */
+.cta {
+  position: relative;
+}
+.cta:before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--grad);
+  z-index: 3;
+}
+footer {
+  background: var(--navy);
+  position: relative;
+}
+footer a:hover {
+  color: #ff5ea0;
+}

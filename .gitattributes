@@ -1,0 +1,3 @@
+# The bundled renderers include vendor shader code. Edit src/motion or src/assembly and rebuild.
+site/assets/drive/film.js linguist-generated=true -diff
+site/assets/walkthroughs/assembly.js linguist-generated=true -diff

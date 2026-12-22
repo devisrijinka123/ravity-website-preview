@@ -1,0 +1,326 @@
+{
+  "about-us": {
+    "name": "About Us",
+    "hero": {
+      "title": "About Ravity",
+      "subtitle": "AI for the people who build and run vehicles.",
+      "description": "Ravity helps automakers and fleet operators put connected vehicle data to work. Sage AI guides strategic decisions, while Agents of Mobility automate daily operations. Teams can speed up engineering, improve quality, run fleets more efficiently, find new revenue streams and deliver a better experience for customers.",
+      "button": "Explore Ravity",
+      "href": "#mission"
+    },
+    "mission": {
+      "title": "Our mission and vision",
+      "items": [
+        {
+          "title": "Mission",
+          "description": "Make insights from connected vehicles accessible and useful to everyone, from global automakers to individual drivers."
+        },
+        {
+          "title": "Vision",
+          "description": "By 2030, we aim to become the global AI platform for connected mobility, helping the industry use vehicle data to operate more efficiently and develop sustainable products and services."
+        }
+      ]
+    },
+    "journey": {
+      "title": "Our journey",
+      "subtitle": "From connected vehicles to AI agents",
+      "items": [
+        {
+          "year": "2022",
+          "details": [
+            "Ravity was founded."
+          ]
+        },
+        {
+          "year": "2023",
+          "details": [
+            "Connected Mobility Platform",
+            "Renault and Stellantis",
+            "2+ continents"
+          ]
+        },
+        {
+          "year": "2024",
+          "details": [
+            "Predictive Maintenance",
+            "Maruti and Innovate UK",
+            "4+ continents"
+          ]
+        },
+        {
+          "year": "2025",
+          "details": [
+            "Sage AI and Agents of Mobility",
+            "MG"
+          ]
+        }
+      ]
+    },
+    "values": {
+      "title": "What guides our work",
+      "items": [
+        {
+          "title": "Innovation first",
+          "description": "We question established ways of working with vehicle data and adapt our platform as the industry evolves."
+        },
+        {
+          "title": "Customer focus",
+          "description": "Customer needs shape the features we build, the insights we deliver and the partners we choose."
+        },
+        {
+          "title": "Data integrity",
+          "description": "We protect the privacy and security of vehicle data and apply strict governance standards to meet regulatory requirements around the world."
+        },
+        {
+          "title": "Collaboration",
+          "description": "We work with automakers, suppliers and technology partners to solve problems they share across the industry."
+        }
+      ]
+    },
+    "leadership": {
+      "title": "The people behind Ravity",
+      "subtitle": "",
+      "board": {
+        "title": "Board of directors",
+        "items": [
+          {
+            "name": "Dr. Tapan Sahoo",
+            "role": "Senior Executive Officer – Digital Enterprise, Information & Cybersecurity",
+            "company": "Maruti Suzuki India Limited (MSIL)",
+            "details": [
+              "Investor nominee director",
+              "34 years in automotive",
+              "Connected mobility",
+              "IIT Delhi · INAE Fellow"
+            ],
+            "image": "team/dr-tapan-sahoo.webp"
+          },
+          {
+            "name": "Vikas Rungta",
+            "role": "Co-Founder & CEO",
+            "image": "team/vikas-rungta.webp",
+            "company": "Ravity Software Solutions Pvt. Limited",
+            "details": [
+              "Co-Founder",
+              "CEO",
+              "Connected Mobility",
+              "AI & Fleet Tech"
+            ]
+          }
+        ]
+      },
+      "team": {
+        "title": "Our team",
+        "items": [
+          {
+            "name": "Vikas Rungta",
+            "role": "Co-Founder & CEO",
+            "image": "team/vikas-rungta.webp"
+          },
+          {
+            "name": "Ananth Ram",
+            "role": "Co-Founder & VP Engineering",
+            "image": "team/ananth-ram.webp"
+          },
+          {
+            "name": "Gayathri Narayanan",
+            "role": "Head of Products and Delivery",
+            "image": "team/gayathri-narayanan.webp"
+          },
+          {
+            "name": "Vipul Nair",
+            "role": "Vice President - Sales and Partnerships",
+            "image": "team/vipul-nair.webp"
+          },
+          {
+            "name": "Abirami NG",
+            "role": "Sr Data Engineer",
+            "image": "team/abirami-ng.webp"
+          },
+          {
+            "name": "Anita Igal",
+            "role": "Sr Data Engineer",
+            "image": "team/anita-igal.webp"
+          },
+          {
+            "name": "Vijithra",
+            "role": "Data Engineer",
+            "image": "team/vijithra.webp"
+          },
+          {
+            "name": "Ansuman Kumar",
+            "role": "AI Forward Deployed Engineer",
+            "image": "team/ansuman-kumar.webp"
+          },
+          {
+            "name": "C Adarsh",
+            "role": "Data Engineer",
+            "image": "team/c-adarsh.webp"
+          },
+          {
+            "name": "Ullas Nayaka",
+            "role": "Data Engineer",
+            "image": "team/ullas-nayaka.webp"
+          },
+          {
+            "name": "Asvahini S",
+            "role": "Data Engineer",
+            "image": "team/asvahini-s.webp"
+          },
+          {
+            "name": "Sanjay K",
+            "role": "Data Engineer",
+            "image": "team/sanjay-k.webp"
+          },
+          {
+            "name": "Devisri Jinka",
+            "role": "Front-end Developer",
+            "image": "team/devisri-jinka.webp"
+          },
+          {
+            "name": "Meganathan S",
+            "role": "Front-end Developer",
+            "image": "team/meganathan-s.webp"
+          },
+          {
+            "name": "Omkar Bhagat",
+            "role": "Data Scientist",
+            "image": "team/omkar-bhagat.webp"
+          },
+          {
+            "name": "Rajiv Rajkumar",
+            "role": "Data Scientist",
+            "image": "team/rajiv-rajkumar.webp"
+          },
+          {
+            "name": "Hardik",
+            "role": "Associate Data Science Engineer",
+            "image": "team/hardik.webp"
+          },
+          {
+            "name": "Monali Dadure",
+            "role": "DevOps Engineer",
+            "image": "team/monali-dadure.webp"
+          },
+          {
+            "name": "Nikhil Joshi",
+            "role": "Associate DevOps",
+            "image": "team/nikhil-joshi.webp"
+          },
+          {
+            "name": "Adithya Suresh",
+            "role": "Sr DevOps Engineer",
+            "image": "team/adithya-suresh.webp"
+          },
+          {
+            "name": "Darshan Shet",
+            "role": "Associate Data Science Engineer",
+            "image": "team/darshan-shet.webp"
+          },
+          {
+            "name": "Shrishti Prasad",
+            "role": "Associate Data Engineer",
+            "image": "team/shrishti-prasad.webp"
+          },
+          {
+            "name": "Yakash S",
+            "role": "Associate Data Engineer",
+            "image": "team/yakash-s.webp"
+          },
+          {
+            "name": "Jothis R",
+            "role": "Video Content Specialist",
+            "image": "team/jothis-r.webp"
+          }
+        ]
+      },
+      "button": "Join Our Team",
+      "href": "/company/join-Our-team"
+    },
+    "results": {
+      "title": "Results for our customers",
+      "quote": "Ravity's platform delivered use cases and outcomes which we had failed to achieve working with industry leader service providers. Their platform capability to ingest data at scale and provide industry-focused insight is amazing.",
+      "author": "Head of Quality, Global OEM",
+      "captions": [
+        "Connected vehicle data at scale",
+        "Insights for the automotive industry",
+        "Measurable outcomes"
+      ]
+    },
+    "awards": true
+  },
+  "join-Our-team": {
+    "name": "Join Our Team",
+    "hero": {
+      "title": "Build the future of connected mobility",
+      "description": "At Ravity, we build AI and data technology that shapes how millions of people travel. We value fresh ideas, technical excellence and solving complex problems together.",
+      "button": "Explore our culture",
+      "href": "#culture"
+    },
+    "openings": {
+      "title": "Current openings",
+      "items": [
+        {
+          "title": "Sales Leader – Connected Mobility Solutions",
+          "description": "Lead the full sales cycle, from prospecting to closing deals. Pitch to senior executives and grow revenue for our AI products across India, Europe, the UK and Africa. You’ll need an MBA, an engineering background, 3+ years in B2B sales and experience working with OEMs or mobility companies. Experience in SaaS, IoT or telematics is preferred.",
+          "button": "Apply now",
+          "href": "mailto:careers@ravity.io?subject=Application%20for%20Job&body=Dear%20HR%2C%0A%0AI%20am%20interested%20in%20applying%20for%20the%20job."
+        },
+        {
+          "title": "Junior Scrum Master and Jira Coordinator",
+          "description": "Facilitate sprints, manage Jira and coordinate work across the team. You’ll work closely with the Product Manager as you prepare to lead Agile delivery independently. We’re looking for Scrum and Jira certifications, 1–1.5 years of Agile experience and strong communication skills.",
+          "button": "Apply now",
+          "href": "mailto:careers@ravity.io?subject=Application%20for%20Job&body=Dear%20HR%2C%0A%0AI%20am%20interested%20in%20applying%20for%20the%20job."
+        }
+      ]
+    },
+    "culture": {
+      "title": "Life at Ravity",
+      "subtitle": "Culture and community",
+      "items": [
+        "Bold ideas",
+        "A global team",
+        "Your voice matters",
+        "Real impact"
+      ],
+      "gallery": [
+        {
+          "image": "team/team-dinner.webp",
+          "alt": "Ravity team dinner",
+          "width": 821,
+          "height": 512
+        },
+        {
+          "image": "team/spresso-award.webp",
+          "alt": "Ravity receives the second runner-up award for S-Presso",
+          "width": 821,
+          "height": 512
+        },
+        {
+          "image": "team/caev-expo.webp",
+          "alt": "Ravity at CAEV Expo",
+          "width": 1443,
+          "height": 512
+        },
+        {
+          "image": "team/campx.webp",
+          "alt": "Colleagues at CampX by Volvo Group",
+          "width": 702,
+          "height": 512
+        },
+        {
+          "image": "team/team-lunch.webp",
+          "alt": "The team sharing lunch",
+          "width": 821,
+          "height": 512
+        },
+        {
+          "image": "team/terrace.webp",
+          "alt": "Team selfie on the terrace",
+          "width": 815,
+          "height": 512
+        }
+      ]
+    }
+  }
+}

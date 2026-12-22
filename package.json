@@ -1,0 +1,20 @@
+{
+  "name": "ravity",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build:assembly": "esbuild src/assembly/main.mjs --bundle --minify --outfile=site/assets/walkthroughs/assembly.js",
+    "build:motion": "esbuild src/motion/main.mjs --bundle --minify --loader:.webp=dataurl --outfile=site/assets/drive/film.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}

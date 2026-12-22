@@ -1,0 +1,712 @@
+{
+  "connected-mobility": {
+    "name": "Connected Mobility",
+    "hero": {
+      "title": "See how vehicles perform on the road",
+      "description": "Ravity uses AI to help engineering, quality and customer experience teams spot problems in connected vehicles and trace them to their source.",
+      "cta": {
+        "label": "Request Demo",
+        "href": "/request-demo"
+      }
+    },
+    "overview": {
+      "title": "One view of billions of vehicle signals",
+      "description": "Connect data about trips, components and driving conditions. Your teams can analyze those relationships securely as the number of connected vehicles grows.",
+      "items": [
+        {
+          "title": "A shared data model",
+          "description": "Ravity maps each vehicle and its components to performance data and environmental conditions.",
+          "bullets": [
+            "Trace each component within the vehicle’s architecture",
+            "Give applications and analytics tools a standard way to access data"
+          ],
+          "graphic": {
+            "title": "Integrated data layer",
+            "inputs": [
+              "Connected vehicle telemetry",
+              "Weather information",
+              "Altitude",
+              "V2V communication",
+              "Vehicle specifications"
+            ],
+            "outputs": [
+              "SaaS platform"
+            ]
+          }
+        },
+        {
+          "title": "Cloud infrastructure",
+          "description": "Ravity combines the flexibility of a data lake with the speed of a data warehouse.",
+          "bullets": [
+            "Give AI models long-term memory so they can draw on prior work",
+            "Analyze data in batches or as it arrives",
+            "Maintain consistent performance during complex analyses"
+          ],
+          "graphic": {
+            "columns": [
+              {
+                "title": "Data sources",
+                "subtitle": "Internal and external",
+                "hub": "IoT Hub",
+                "items": [
+                  {
+                    "title": "Connected vehicle data",
+                    "description": "MQTT"
+                  },
+                  {
+                    "title": "Aftermarket device data",
+                    "description": "TCP"
+                  },
+                  {
+                    "title": "IoT sensor data",
+                    "description": "TCP, MQTT"
+                  },
+                  {
+                    "title": "API data",
+                    "description": "REST"
+                  },
+                  {
+                    "title": "Contextual data",
+                    "description": "REST"
+                  }
+                ]
+              },
+              {
+                "title": "Data processing",
+                "items": [
+                  {
+                    "title": "Ingestion",
+                    "description": "Receive high volumes of raw data as events occur"
+                  },
+                  {
+                    "title": "Normalization",
+                    "description": "Decode vehicle data using a library of data profiles"
+                  },
+                  {
+                    "title": "Context",
+                    "description": "Add weather, location, fuel and other event data"
+                  },
+                  {
+                    "title": "Transformation",
+                    "description": "Organize data for each product, including trip files"
+                  },
+                  {
+                    "title": "Data loading",
+                    "description": "Process historical data in batches"
+                  }
+                ]
+              },
+              {
+                "title": "Data storage",
+                "items": [
+                  {
+                    "title": "Data hub and catalog",
+                    "description": "A catalog of anonymized and non-anonymized data"
+                  },
+                  {
+                    "title": "Analytics zone",
+                    "description": "Anonymized and non-anonymized records of trips, data points and driver behavior"
+                  },
+                  {
+                    "title": "Raw staging zone",
+                    "description": "Raw trip records and other data points"
+                  }
+                ]
+              },
+              {
+                "title": "Services",
+                "items": [
+                  {
+                    "title": "Data as a service"
+                  },
+                  {
+                    "title": "Data as an API"
+                  },
+                  {
+                    "title": "Consent engine (product profile)"
+                  },
+                  {
+                    "title": "Anonymization of VINs, location and other data"
+                  },
+                  {
+                    "title": "Machine learning services"
+                  },
+                  {
+                    "title": "Feature engineering"
+                  },
+                  {
+                    "title": "Data aggregation"
+                  }
+                ]
+              },
+              {
+                "title": "Channels",
+                "items": [
+                  {
+                    "title": "Developer portal"
+                  },
+                  {
+                    "title": "Web application"
+                  },
+                  {
+                    "title": "Mobile application"
+                  },
+                  {
+                    "title": "Marketplace"
+                  },
+                  {
+                    "title": "Consent management"
+                  },
+                  {
+                    "title": "Innovation Hub"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Data quality and access",
+          "description": "Control who can use vehicle data and keep a record of how teams handle it.",
+          "bullets": [
+            "Set access permissions by role and data sensitivity",
+            "Detect and correct data quality issues automatically",
+            "Keep complete audit trails for regulatory compliance"
+          ],
+          "graphic": {
+            "title": "Enterprise data governance",
+            "inputs": [
+              "Document management",
+              "Access controls",
+              "Connected vehicle data",
+              "Compliance reports"
+            ],
+            "outputs": [
+              "Data quality"
+            ]
+          }
+        }
+      ]
+    },
+    "diagram": {
+      "title": "How Ravity analyzes vehicle data",
+      "inputs": [
+        "Vehicle telemetry",
+        "Geographic and environmental data",
+        "Infrastructure and regulatory data",
+        "Driver and vehicle profiles",
+        "Context and timing",
+        "Customer and market data"
+      ],
+      "steps": [
+        {
+          "title": "Ingest",
+          "subtitle": "Connect to any vehicle, anywhere",
+          "description": "Ravity collects data from older and newer vehicles. It protects the integrity and security of each record across vehicle types, protocols and connection methods.",
+          "stats": [
+            {
+              "value": "1500+",
+              "label": "Data elements supported"
+            },
+            {
+              "value": "50+",
+              "label": "Vehicle brands"
+            }
+          ]
+        },
+        {
+          "title": "Harmonize",
+          "subtitle": "Bring data into a common format",
+          "description": "Ravity maps data from different sources to the same model, linking components and performance measures to the conditions in which a vehicle operates.",
+          "stats": [
+            {
+              "value": "1500+",
+              "label": "Data elements supported"
+            },
+            {
+              "value": "50+",
+              "label": "Vehicle brands"
+            }
+          ]
+        },
+        {
+          "title": "Process",
+          "subtitle": "Track changes in performance",
+          "description": "Ravity compares vehicle performance across trips and driving conditions. It calculates key metrics and flags trends or unusual readings that conventional analysis might miss.",
+          "stats": [
+            {
+              "value": "10 Billion+",
+              "label": "Data points processed daily with 99.99% reliability"
+            }
+          ]
+        },
+        {
+          "title": "Analyze",
+          "subtitle": "Decide what to do next",
+          "description": "Ravity uses hundreds of statistical and AI models to recommend what to investigate or improve.",
+          "stats": [
+            {
+              "value": "10 Million+",
+              "label": "Models executed daily"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        "Dashboard",
+        "Mobile application",
+        "Self-service",
+        "API",
+        "Website"
+      ]
+    },
+    "impact": {
+      "title": "Connected vehicles across three continents",
+      "description": "Vehicle manufacturers, fleet operators and mobility providers use Ravity to monitor vehicle signals, analyze trips and predict performance.",
+      "stats": [
+        {
+          "value": "1 Million+",
+          "label": "Vehicles connected"
+        },
+        {
+          "value": "10 Billion+",
+          "label": "Data points processed daily"
+        },
+        {
+          "value": "10 Million+",
+          "label": "Trips analyzed daily"
+        },
+        {
+          "value": "50 Million+",
+          "label": "Predictive calculations performed daily"
+        },
+        {
+          "value": "50 Million+",
+          "label": "Vehicle signals monitored"
+        },
+        {
+          "value": "100 Million+",
+          "label": "Machine learning models in production"
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "Ravity's platform capability to ingest data at scale and provide industry-focused insights is amazing. We achieved outcomes we had failed to realize with much larger service providers.",
+          "author": "Quality Executive, Global OEM"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Explore the Connected Mobility platform",
+      "description": "See how Ravity connects vehicle signals to the components and driving conditions behind them.",
+      "label": "Request Demo",
+      "href": "/request-demo",
+      "button": "Request Demo"
+    }
+  },
+  "sage-ai": {
+    "name": "Sage AI",
+    "hero": {
+      "title": "Ask Sage AI about your vehicles",
+      "description": "Ask why a fault keeps recurring, how a design performs on the road or when a fleet needs maintenance. Sage AI uses vehicle data to help you decide what to do next.",
+      "cta": {
+        "label": "Request Demo",
+        "href": "/request-demo"
+      }
+    },
+    "overview": {
+      "title": "Trained on real-world vehicle data",
+      "description": "Sage AI learns how vehicles behave on the road. You can adapt it to the vehicles, customers and operating conditions your teams work with.",
+      "items": [
+        {
+          "title": "Make decisions 70% faster",
+          "description": "Sage AI has processed terabytes of vehicle data to give mobility teams immediate answers to operational questions."
+        },
+        {
+          "title": "Spot patterns in vehicle use",
+          "description": "See how driving habits and vehicle use relate to changes in performance and maintenance needs."
+        },
+        {
+          "title": "Train models on your own data",
+          "description": "Build proprietary AI models that reflect the vehicles you operate and the questions your teams need to answer."
+        }
+      ]
+    },
+    "suite": {
+      "title": "Sage AI for each team",
+      "tabs": [
+        {
+          "title": "Quality Sage",
+          "description": "Describe a quality issue in your own words. Quality Sage looks for recurring faults, helps identify the cause and suggests what to investigate next.",
+          "demo": {
+            "title": "DTC Specialist Agent",
+            "prompt": "What are the most occured DTC's over the time?",
+            "response": "The most occurred Diagnostic Trouble Codes (DTCs) over time are as follows:",
+            "chartTitle": "Top 10 Most Occurred DTCs",
+            "columns": [
+              "DTC Code",
+              "Occurrence Count"
+            ],
+            "rows": [
+              [
+                "U0100",
+                1017
+              ],
+              [
+                "U0151",
+                678
+              ],
+              [
+                "B1060",
+                603
+              ],
+              [
+                "U0401",
+                522
+              ],
+              [
+                "B150A",
+                506
+              ],
+              [
+                "C1175",
+                458
+              ],
+              [
+                "U0121",
+                424
+              ],
+              [
+                "U0140",
+                409
+              ],
+              [
+                "C1161",
+                377
+              ],
+              [
+                "U0155",
+                318
+              ]
+            ],
+            "summary": "The data reveals that the DTC U0100 is the most frequently occurring code with 1017 occurrences, followed by U0151 with 678 occurrences. These codes likely indicate recurring issues in the vehicle systems they are associated with. The top 5 DTCs account for a significant portion of the total occurrences, suggesting that these are critical areas to investigate for potential root causes and corrective actions. Additionally, the presence of both network-related (U-codes) and body-related (B-codes) faults highlights the need for a comprehensive diagnostic approach across multiple vehicle systems.",
+            "widgets": [
+              "Top 10 Most Frequent DTCs",
+              "Average DTCs Per Vehicle by Model Variant",
+              "Top ECUs by DTC Occurrence",
+              "DTCs Breakdown by Status",
+              "DTC Occurrence Trend Over Time",
+              "Average DTCs by Vehicle Model",
+              "Average DTCs by Car Type",
+              "DTC Occurrence Rate by Fuel Type",
+              "DTC Occurrence by Engine Type"
+            ]
+          },
+          "label": "Quality Sage",
+          "asset": "interfaces/sage/quality-sage.webp",
+          "alt": "Quality Sage ranks the ten most frequent diagnostic trouble codes. U0100 leads with 1,017 occurrences."
+        },
+        {
+          "title": "Engineering Sage",
+          "description": "Ask how a design performs in real driving conditions. Engineering Sage helps you validate design choices and identify where to make improvements.",
+          "demo": {
+            "status": "Coming Soon",
+            "prompt": "Are you ready?",
+            "note": "Stay tuned!"
+          },
+          "label": "Engineering Sage",
+          "comingSoon": true,
+          "mediaText": "Coming soon. Are you ready? Stay tuned!",
+          "asset": "interfaces/sage/engineering-sage.webp",
+          "alt": "Engineering Sage compares how much energy vehicles use on the road and on the test track."
+        },
+        {
+          "title": "Fleet Sage",
+          "description": "Compare vehicle performance across your fleet. Ask Fleet Sage where you could improve utilization or adjust maintenance plans.",
+          "demo": {
+            "title": "Fleet_Analysis",
+            "prompt": "Can you provide me with fleet names which consists of diseal vehicles",
+            "response": "Based on the provided data, the fleet names are as follows:",
+            "columns": [
+              "fleet_name"
+            ],
+            "rows": [
+              [
+                "VALCODE"
+              ],
+              [
+                "Babel trans"
+              ],
+              [
+                "STB BETON"
+              ],
+              [
+                "Internal"
+              ]
+            ],
+            "note": "However, the data does not specify which of these fleets consist of diesel vehicles. To answer the user's query, additional information about the fuel type of vehicles in each fleet is required.",
+            "summary": "The current dataset lists fleet names but lacks details about the fuel type of vehicles within these fleets. Without this information, it is not possible to determine which fleets consist of diesel vehicles. To proceed, data from the fleet_vehicles_agent collection, specifically the fuel_type attribute, should be queried to identify diesel vehicles and their associated fleets.",
+            "widgets": [
+              "45 total_vehicles",
+              "Average Speed by Region",
+              "Green Driving Score by Fleet",
+              "Fuel Rail Pressure by Fuel Type",
+              "Average Coolant Temperature by Fleet",
+              "Crash Events by Fleet"
+            ]
+          },
+          "label": "Fleet Sage",
+          "asset": "interfaces/sage/fleet-sage.webp",
+          "alt": "Fleet Sage ranks three fleets by green driving score. Nagpur Fleet ranks first."
+        },
+        {
+          "title": "Customer Sage",
+          "description": "Ask about customer behavior and preferences. Customer Sage helps you plan personalized campaigns and decide how to reach each audience.",
+          "demo": {
+            "status": "Coming Soon",
+            "prompt": "Are you ready?",
+            "note": "Stay tuned!"
+          },
+          "label": "Customer Sage",
+          "comingSoon": true,
+          "mediaText": "Coming soon. Are you ready? Stay tuned!",
+          "asset": "interfaces/sage/customer-sage.webp",
+          "alt": "Customer Sage compares the priorities of vehicle owners and prospective buyers."
+        },
+        {
+          "title": "Compliance Sage",
+          "description": "Ask how a regulation applies to your operations. Compliance Sage helps you understand the requirements and explore ways to meet them.",
+          "demo": {
+            "status": "Coming Soon",
+            "prompt": "Are you ready?",
+            "note": "Stay tuned!"
+          },
+          "label": "Compliance Sage",
+          "comingSoon": true,
+          "mediaText": "Coming soon. Are you ready? Stay tuned!",
+          "asset": "interfaces/sage/compliance-sage.webp",
+          "alt": "Compliance Sage compares open reviews for emissions, battery lifecycle, approvals and materials across two fleets."
+        }
+      ]
+    },
+    "impact": {
+      "title": "Lower costs and faster model launches",
+      "stats": [
+        {
+          "value": "15%",
+          "label": "Increase in fleet utilization"
+        },
+        {
+          "value": "6 months",
+          "label": "Faster time-to-market for new models"
+        },
+        {
+          "value": "40%",
+          "label": "Reduction in warranty costs"
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "When you can predict fleet maintenance needs with 95% accuracy, you don't just save costs—you completely transform operations.",
+          "author": "Fleet Operations Director, Global Logistics Leader"
+        },
+        {
+          "quote": "SAGE's predictive analytics helped us identify component failures weeks before they occurred, allowing proactive interventions that reduced warranty claims significantly.",
+          "author": "VP of Quality, Global OEM"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Talk to a Sage AI expert",
+      "description": "See how your team can investigate a recurring issue and reach a decision sooner.",
+      "label": "Request Demo",
+      "href": "/request-demo",
+      "button": "Request Demo"
+    }
+  },
+  "agents-of-mobility": {
+    "name": "Agents of Mobility",
+    "hero": {
+      "title": "AI agents for engineering and operations",
+      "description": "Ravity’s agents help teams predict failures, improve designs and match customers with vehicles. Measure the return through lower costs, higher revenue and better service.",
+      "cta": {
+        "label": "Request Demo",
+        "href": "/request-demo"
+      }
+    },
+    "overview": {
+      "title": "What agents can handle on their own",
+      "description": "Agents analyze vehicle data and make decisions across engineering, quality, fleet management and sales.",
+      "items": [
+        {
+          "title": "Act in minutes",
+          "description": "Agents interpret complex, unstructured data and take action within minutes."
+        },
+        {
+          "title": "Apply team expertise 24/7",
+          "description": "Agents draw on your organization’s knowledge to apply the same standards of analysis across teams and shifts."
+        },
+        {
+          "title": "Make time for product development",
+          "description": "With agents handling routine analysis, specialists can develop products, enter new markets and improve the customer experience."
+        }
+      ]
+    },
+    "suite": {
+      "title": "Explore agents by team",
+      "tabs": [
+        {
+          "title": "Quality Agent",
+          "outcomesTitle": "Outcomes",
+          "outcomes": [
+            "Reduce warranty costs by more than 20%",
+            "Cut the time to respond to field issues from months to hours",
+            "Predict quality issues and act before failures occur",
+            "Identify which quality issues need attention"
+          ],
+          "agents": [
+            {
+              "title": "Predictive Failure Agent",
+              "description": "Identifies early signs of component failure"
+            },
+            {
+              "title": "Warranty Analytics Agent",
+              "description": "Flags where warranty costs are likely to rise"
+            },
+            {
+              "title": "Parts Impact Agent",
+              "description": "Predicts how changes to parts could affect vehicle quality"
+            },
+            {
+              "title": "DTC Analytics",
+              "description": "Identifies patterns in fault codes to help prevent recalls"
+            },
+            {
+              "title": "Recall Management Agent",
+              "description": "Narrows the scope of recalls to save millions"
+            }
+          ],
+          "label": "Quality Agent"
+        },
+        {
+          "title": "Engineering Agent",
+          "outcomesTitle": "Outcomes",
+          "outcomes": [
+            "Shorten vehicle development cycles",
+            "Validate designs against real-world performance data",
+            "Adapt component specifications to actual usage",
+            "Test designs virtually to reduce prototype costs"
+          ],
+          "agents": [
+            {
+              "title": "Mission Profile Agent",
+              "description": "Recommends design changes based on how drivers use their vehicles"
+            },
+            {
+              "title": "Road Condition",
+              "description": "Assesses how road conditions affect vehicles and recommends ways to improve durability"
+            },
+            {
+              "title": "Battery Optimization",
+              "description": "Analyzes battery performance and recommends charging strategies"
+            },
+            {
+              "title": "Digital Twin Agent",
+              "description": "Creates virtual vehicle models to test design changes instantly"
+            }
+          ],
+          "label": "Engineering Agent"
+        },
+        {
+          "title": "Fleet Agent",
+          "outcomesTitle": "Outcomes",
+          "outcomes": [
+            "Reduce fleet operating costs by up to 15%",
+            "Improve vehicle utilization and operating efficiency",
+            "Extend vehicle life through predictive maintenance",
+            "Increase residual value"
+          ],
+          "agents": [
+            {
+              "title": "Fleet Optimization Agent",
+              "description": "Automatically assigns fleet resources where they’re needed"
+            },
+            {
+              "title": "Driver Behavior Agent",
+              "description": "Recommends safer, more sustainable driving practices"
+            },
+            {
+              "title": "Predictive Maintenance Agent",
+              "description": "Predicts failures and schedules maintenance"
+            },
+            {
+              "title": "Fuel Management Agent",
+              "description": "Analyzes fuel consumption and suggests ways to reduce it"
+            },
+            {
+              "title": "Fleet Health Agent",
+              "description": "Uses real-world vehicle data to identify fleet improvements sooner"
+            }
+          ],
+          "label": "Fleet Agent"
+        },
+        {
+          "title": "Sales Agent",
+          "outcomesTitle": "Outcomes",
+          "outcomes": [
+            "Increase showroom visits and convert more visits into sales",
+            "Manage inventory more efficiently",
+            "Reach the customers most likely to buy",
+            "Shorten the sales cycle"
+          ],
+          "agents": [
+            {
+              "title": "Purchase Recommendation Agent",
+              "description": "Recommends vehicles that match each customer’s needs"
+            },
+            {
+              "title": "Personalized Advertising Agent",
+              "description": "Uses customer preferences to target advertising campaigns automatically"
+            }
+          ],
+          "label": "Sales Agent"
+        }
+      ]
+    },
+    "impact": {
+      "title": "From early warnings to lower warranty costs",
+      "description": "Quality, engineering, fleet management, sales and after-sales service teams use Ravity agents to act on vehicle data.",
+      "stats": [
+        {
+          "value": "1 Million+",
+          "label": "Vehicles powered by Ravity Agents"
+        },
+        {
+          "value": "5+",
+          "label": "Continents with deployments"
+        },
+        {
+          "value": "40%",
+          "label": "Reduction in warranty costs"
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "Ravity's Predictive Failure Agent helped us identify component issues for aftermarket weeks before they occurred, enabling proactive interventions that reduced warranty claims significantly.",
+          "author": "VP of Engineering, Global OEM"
+        },
+        {
+          "quote": "When you can predict fleet maintenance needs with 95% accuracy, you don't just save costs—you completely transform operations.",
+          "author": "Fleet Operations Director, Major Logistics Company"
+        }
+      ]
+    },
+    "cta": {
+      "title": "See Agents of Mobility at work",
+      "description": "Explore how agents automate routine tasks and help your team decide where to focus.",
+      "label": "Request Demo",
+      "href": "/request-demo",
+      "button": "Request Demo"
+    }
+  }
+}

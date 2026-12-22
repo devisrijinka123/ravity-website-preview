@@ -1,0 +1,199 @@
+[
+  {
+    "number": "01",
+    "title": "Market Quality AI Agent",
+    "headline": "Helping one quality team handle 10+ vehicle launches",
+    "client": "Global automaker",
+    "problem": "The automaker planned to launch 10+ vehicles and double sales in two years. Its quality team had to keep pace and improve customer satisfaction without adding staff.",
+    "solution": [
+      "Built a system of cooperating AI agents and a generative AI advisor on Ravity’s Connected Mobility Platform.",
+      "Brought together connected vehicle data, DMS records, a failure database and historical information."
+    ],
+    "scope": [
+      "Millions of vehicles across 10+ models",
+      "4 vehicle types covering petrol, hybrid, electric and compressed natural gas models",
+      "Around 2 TB of data per day",
+      "An estimated 10 million+ trips and billions of data points per day"
+    ],
+    "benefits": [
+      "The quality team developed the skills to spend more time on complex problems and less on routine work.",
+      "Engineers found the causes of faults and responded to issues in the field faster.",
+      "Employee satisfaction and engagement rose.",
+      "Vehicle data became part of everyday quality decisions."
+    ]
+  },
+  {
+    "number": "02",
+    "title": "Quality Enhancement",
+    "headline": "Predicting faults across 500,000 connected vehicles",
+    "client": "Global automaker",
+    "problem": "The automaker wanted to respond faster to quality issues in the field, spot emerging problems earlier and eventually predict failures.",
+    "solution": [
+      "Used Ravity’s Connected Mobility Platform to predict vehicle and component failures.",
+      "Created a digital twin to investigate vehicles that had failed.",
+      "Linked related defects to help engineers diagnose faults."
+    ],
+    "scope": [
+      "500,000 vehicles across 4 models",
+      "2 vehicle types covering petrol and hybrid models",
+      "400+ distinct signals",
+      "10 billion+ data points per day",
+      "5 million performance indicators and metrics generated daily"
+    ],
+    "benefits": [
+      "Engineers identified the causes of failures faster and responded sooner to issues in the field.",
+      "Failure predictions helped keep vehicles in use longer and extend their working life.",
+      "Warranty costs fell.",
+      "Customer experience and satisfaction improved.",
+      "The quality team became more productive."
+    ]
+  },
+  {
+    "number": "03",
+    "title": "Vehicle Reliability",
+    "headline": "Finding the vehicles and parts most likely to fail",
+    "client": "European automaker",
+    "problem": "Recurring vehicle failures were eroding customer trust, weakening the brand and driving up warranty costs.",
+    "solution": [
+      "Analyzed 450+ high-fidelity signals to build a digital twin that tracked each vehicle over time.",
+      "Added location, weather and vehicle specifications to the data.",
+      "Applied statistical and AI models to identify vehicles and parts at high risk of failure."
+    ],
+    "scope": [
+      "An initial 10,000 vehicles, with coverage extended to 2 million+",
+      "450+ signals across 5+ vehicle architectures",
+      "100+ vehicle parts",
+      "100+ EDA points and 250+ performance indicators"
+    ],
+    "benefits": [
+      "Engineers traced failures to their causes and responded to issues faster.",
+      "Vehicles lasted longer and warranty costs fell.",
+      "Teams began identifying problems early and predicting failures.",
+      "Customer satisfaction and brand recall improved."
+    ]
+  },
+  {
+    "number": "04",
+    "title": "BOM Analytics",
+    "headline": "Tracing faults and checking compliance across 50,000+ parts",
+    "client": "Global automaker based in Europe",
+    "problem": "A growing variety of parts made the supply chain more complex and pushed up procurement and standardization costs. Over-the-air software updates were failing more often.",
+    "solution": [
+      "Used Automotive DNA to connect engineering, manufacturing and service bills of materials with change and process records.",
+      "Defined common terms and relationships so teams could trace links across systems.",
+      "Mapped those links in a knowledge graph and set up alerts for exceptions."
+    ],
+    "scope": [
+      "2 vehicle platforms and 20+ models",
+      "Design, manufacturing and service bills of materials",
+      "50,000+ parts across the supply chain",
+      "Generative AI support",
+      "Software configurations and over-the-air update records"
+    ],
+    "benefits": [
+      "Teams assessed the risk of parts failing more quickly.",
+      "Engineers standardized parts across vehicle models.",
+      "Recall management improved.",
+      "Over-the-air updates carried less risk.",
+      "Warranty and parts procurement costs fell."
+    ]
+  },
+  {
+    "number": "05",
+    "title": "Road Condition Monitoring",
+    "headline": "Tracking road wear to keep mining fleets moving",
+    "client": "Global heavy vehicle manufacturer",
+    "problem": "The manufacturer wanted to improve productivity at mine sites. Operators needed real-time information on changing terrain, road wear, vehicle performance and driver behavior.",
+    "solution": [
+      "Used Ravity’s Road Condition Monitoring product and its machine learning model to calculate the International Roughness Index (IRI).",
+      "Matched observations to roads with location tags and reverse lookups.",
+      "Added vehicle specifications and road elevation to each assessment."
+    ],
+    "scope": [
+      "Detection of bumps, humps and sharp curves",
+      "IRI calculations for road surfaces",
+      "Identification of accident zones",
+      "Monitoring of driver and vehicle behavior to find areas for improvement"
+    ],
+    "benefits": [
+      "The manufacturer made a stronger business case for selling vehicles to mine operators.",
+      "Vehicles were more productive and operators saw a faster return on investment.",
+      "Vehicles failed less often.",
+      "Safety at mine sites improved.",
+      "The manufacturer could generate revenue from road data."
+    ]
+  },
+  {
+    "number": "06",
+    "title": "SDV Capabilities",
+    "headline": "Connecting 20+ accessories in software-defined vehicles",
+    "client": "After-sales team at a European automaker",
+    "problem": "Drivers expected connected accessories in their vehicles. The existing accessories lacked connectivity, and failures were pushing up costs.",
+    "solution": [
+      "Installed aftermarket hardware to connect accessories to the vehicle.",
+      "Built a mobile app to manage and remotely control accessories.",
+      "Developed an Android Auto app to show accessory performance on the infotainment screen.",
+      "Built a platform to analyze failures."
+    ],
+    "scope": [
+      "2 vehicle models",
+      "20+ third-party accessories",
+      "A simpler experience for drivers across accessories",
+      "20+ rules that automate actions to extend accessory life"
+    ],
+    "benefits": [
+      "Sales increased.",
+      "Customer experience and retention improved.",
+      "Warranty costs fell.",
+      "The new capabilities helped the team compete for additional contracts."
+    ]
+  },
+  {
+    "number": "07",
+    "title": "Delivery Process",
+    "headline": "Protecting vehicle quality from factory to handover",
+    "client": "Global automaker",
+    "problem": "Vehicles developed faults on the journey from the factory to the storage yard and then to the dealer. The automaker wanted to reduce damage at every stage.",
+    "solution": [
+      "Used computer vision and telematics to record each vehicle’s condition from the end of production to customer handover.",
+      "Added weather, location and vehicle specifications to identify ways to reduce damage in transit.",
+      "Created dashboards and 15+ performance indicators to track improvements."
+    ],
+    "scope": [
+      "Detection of vehicle faults and missing items in transit",
+      "Identification of process changes to prevent recurring damage",
+      "A digital image of the vehicle to reassure the customer"
+    ],
+    "benefits": [
+      "Customers received vehicles in factory condition.",
+      "Customer trust increased and J.D. Power ratings rose.",
+      "Supply chain operations and inventory management improved.",
+      "Fewer problems arose during transit."
+    ]
+  },
+  {
+    "number": "08",
+    "title": "Emission Compliance",
+    "headline": "Measuring real-world emissions from fuel use and tire wear",
+    "client": "UK government",
+    "problem": "The government needed a reliable picture of on-road emissions to guide sustainability initiatives and meet net zero requirements.",
+    "solution": [
+      "Calculated emissions in real time from vehicle fuel consumption.",
+      "Estimated nanoparticle emissions from tire wear.",
+      "Monitored overall vehicle performance and tracked sustainability indicators to recommend ways to cut emissions."
+    ],
+    "scope": [
+      "Combustion, hybrid and electric vehicles",
+      "Calculation of carbon footprints and analysis of ways to reduce them",
+      "Analysis of nanoparticle emissions and opportunities to limit them",
+      "Forecasts of total on-road emissions and recommendations for sustainability initiatives"
+    ],
+    "benefits": [
+      "Teams could anticipate compliance issues.",
+      "Officials gained a clearer picture of actual emissions on the road.",
+      "Sustainability reporting improved.",
+      "Measured results guided sustainability initiatives.",
+      "The work supported regulatory compliance and adherence to EU emissions standards."
+    ]
+  }
+]

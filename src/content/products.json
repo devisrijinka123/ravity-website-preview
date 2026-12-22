@@ -1,0 +1,743 @@
+{
+  "quality-intelligence": {
+    "name": "Quality Intelligence",
+    "hero": {
+      "title": "Predict vehicle failures earlier",
+      "description": "Detect, diagnose and resolve quality problems before they reach customers, and bring down warranty costs."
+    },
+    "challenges": {
+      "title": "The cost of late detection",
+      "description": "As vehicles grow more complex and customer expectations rise, waiting for failures can lead to expensive recalls, dissatisfied owners and lasting damage to your brand.",
+      "items": [
+        {
+          "title": "Unexpected failures",
+          "description": "Breakdowns disrupt drivers’ plans and damage their trust in the brand."
+        },
+        {
+          "title": "Warranty costs",
+          "description": "Warranty claims consume 2–5% of revenue, with spikes during recalls."
+        },
+        {
+          "title": "Slow root cause analysis",
+          "description": "Teams struggle to trace a defect to the component responsible and to every vehicle it affects."
+        }
+      ]
+    },
+    "platform": {
+      "title": "AI Connected Mobility Platform",
+      "subtitle": "Find early signs of failure",
+      "description": "Ravity analyzes connected vehicle data for patterns that precede a failure. Quality teams can use those signals to predict issues and act sooner.",
+      "tabs": [
+        {
+          "label": "Vehicle Failure Prediction",
+          "title": "Vehicle Failure Prediction",
+          "description": "Predict potential failures by comparing thousands of high-fidelity signals with vehicle and part specifications, environmental conditions and historical data.",
+          "asset": "interfaces/products/vehicle-failure-prediction.webp",
+          "alt": "Ravity compares vehicle failure risks with trip history, battery voltage and operating conditions."
+        },
+        {
+          "label": "DTC Intelligence",
+          "title": "DTC Intelligence",
+          "description": "See, diagnose and route diagnostic trouble codes to the affected ECU. Track fault-code trends by model, ECU and region, so quality teams send each issue to the right owner and cut response time in the field from 3 months to 3 days.",
+          "asset": "interfaces/products/dtc-analytics.webp",
+          "alt": "Diagnostic trouble codes grouped by frequency, status and location, with daily counts for the selected code."
+        },
+        {
+          "label": "DTC Prediction",
+          "title": "DTC Prediction",
+          "description": "Predict safety-critical diagnostic trouble codes before they appear. Models learn the signal patterns that come before a fault code, so teams fix the cause before a warning light reaches the customer.",
+          "asset": "interfaces/solutions/dtc-prediction.webp",
+          "alt": "Diagnostic trouble codes, daily occurrences and the distribution of affected vehicles."
+        },
+        {
+          "label": "AI Root Cause Analysis",
+          "title": "AI Root Cause Analysis",
+          "description": "Link warranty claims and job cards to the vehicle’s own data to find why failures keep recurring: which component, which conditions and which vehicles share the pattern.",
+          "asset": "interfaces/solutions/bill-of-materials-analytics.webp",
+          "alt": "Components linked to the vehicles and failures they affect."
+        },
+        {
+          "label": "Defect Correlation",
+          "title": "Defect Correlation",
+          "description": "Compare vehicles with and without a defect across electric, combustion, hybrid and plug-in hybrid powertrains. Use 500+ KPIs and 100+ filters to spot early signs of failure.",
+          "asset": "interfaces/solutions/defect-correlation.webp",
+          "alt": "Average speed by trip for vehicles with and without a defect, grouped by powertrain."
+        },
+        {
+          "label": "BOM Fault Analytics",
+          "title": "BOM Fault Analytics",
+          "description": "Map the relationships between vehicles and components in the bill of materials. Identify which vehicles a faulty part affects, act sooner in the field and find parts to standardize or reuse.",
+          "asset": "interfaces/products/bom-fault-analytics.webp",
+          "alt": "A network diagram traces relationships between a vehicle and its component parts."
+        },
+        {
+          "label": "Post-Delivery Inspection",
+          "title": "Post-Delivery Inspection",
+          "description": "Use computer vision, AI and telematics to detect over 100 types of faults during shipping. Track vehicles across the supply chain and help them arrive in factory condition.",
+          "asset": "interfaces/products/post-delivery-inspection.webp",
+          "alt": "The inspection checklist highlights the left door and marks the area to check for damage in the vehicle photo."
+        },
+        {
+          "label": "Warranty Analytics",
+          "title": "Warranty Analytics",
+          "description": "Monitor vehicle performance through the warranty period, and see where claims are likely to rise, so minor issues don’t turn into costly claims or recalls.",
+          "asset": "interfaces/products/warranty-and-recall.webp",
+          "alt": "Warranty claims by month, projected savings and active recalls."
+        }
+      ]
+    },
+    "outcomes": {
+      "title": "How manufacturers improve quality",
+      "items": [
+        {
+          "type": "quote",
+          "quote": "The Ravity platform delivered use cases and outcomes that we had failed to achieve with industry-leading service providers. Their platform's ability to ingest data at scale and provide AI-driven, industry-focused insights is exceptional.",
+          "author": "Head of Quality, Global OEM"
+        },
+        {
+          "type": "stats",
+          "stats": [
+            {
+              "value": "1 Million+",
+              "label": "Predictions daily"
+            },
+            {
+              "value": "1 Billion+",
+              "label": "Trips analyzed daily"
+            }
+          ]
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "story",
+          "title": "Early detection across a global fleet",
+          "description": "A global automaker uses Ravity to monitor approximately 750,000 connected vehicles for potential failures. The platform detects known failure patterns and identifies new ones."
+        },
+        {
+          "type": "story",
+          "title": "A more targeted recall",
+          "description": "When a Tier-1 supplier flagged a possible component defect, the manufacturer used Ravity to identify affected vehicles in the field. It narrowed the recall by 70% and saved millions in warranty costs."
+        },
+        {
+          "type": "story",
+          "title": "Faster response in the field",
+          "description": "An automaker cut its response time for quality issues from 3 months to 3 days, lowering warranty expenses."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Request a personalized demo",
+      "description": "See how leading automakers use Ravity to detect quality issues earlier.",
+      "button": "Request Demo",
+      "href": "/request-demo"
+    }
+  },
+  "engineering-acceleration": {
+    "name": "Engineering Acceleration",
+    "hero": {
+      "title": "Shorten vehicle development cycles",
+      "description": "Use data from vehicles on the road to guide testing, simulation and real-world validation."
+    },
+    "challenges": {
+      "title": "Where simulations fall short",
+      "description": "When simulations miss actual driving conditions, engineers can overdesign some components and underestimate the demands on others.",
+      "items": [
+        {
+          "title": "Limited validation",
+          "description": "Simulations can miss critical conditions that drivers encounter on the road."
+        },
+        {
+          "title": "Disconnected tools",
+          "description": "Separate tools and basic analytics can overlook patterns that span multiple vehicle systems."
+        },
+        {
+          "title": "Missed opportunities for reuse",
+          "description": "Without comparable data across models, engineers struggle to identify parts they can standardize and reuse."
+        }
+      ]
+    },
+    "platform": {
+      "title": "AI Connected Mobility Platform",
+      "subtitle": "Design for real driving conditions",
+      "description": "Use vehicle data to refine designs, reduce development time and validate performance across operating environments.",
+      "tabs": [
+        {
+          "label": "Mission Profile",
+          "title": "Mission Profile",
+          "description": "Explore 500+ performance indicators covering driving behavior, vehicle use and performance across seasons and environments. Account for elevation, weather and road conditions.",
+          "asset": "interfaces/products/mission-profile.webp",
+          "alt": "Trip and battery performance charts with filters for vehicle and date range."
+        },
+        {
+          "label": "Road Condition",
+          "title": "Road Condition",
+          "description": "Analyze road surface quality at scale. Detect potholes, speed bumps and other potential hazards, then assess how they affect vehicle performance, component durability and driver safety.",
+          "asset": "interfaces/products/road-condition.webp",
+          "alt": "A trip map links speed bumps, rough surfaces and potholes to peaks in axle acceleration."
+        },
+        {
+          "label": "Digital Twin",
+          "title": "Digital Twin",
+          "description": "Test components, validate designs and refine specifications without building physical prototypes. Digital replicas update continuously with real-world vehicle performance data.",
+          "asset": "interfaces/products/digital-twin.webp",
+          "alt": "A digital model of the Swift shows powertrain specifications and a chart of engine speed during a trip."
+        },
+        {
+          "label": "BOM Optimization",
+          "title": "BOM Optimization",
+          "description": "Map relationships between vehicles and components in the bill of materials. Use those connections to select, standardize and reuse parts across vehicle generations.",
+          "asset": "interfaces/products/bom-optimization.webp",
+          "alt": "A bill of materials diagram connects parts across engineering and manufacturing records."
+        },
+        {
+          "label": "Component Performance",
+          "anchor": "component-performance",
+          "title": "Component Performance",
+          "description": "Compare how parts perform across vehicle platforms to refine specifications and pick components to standardise.",
+          "comingSoon": true,
+          "mediaText": "Coming soon",
+          "asset": "interfaces/concepts/component-performance.webp",
+          "alt": "A 3D brake assembly with a slotted rotor, red caliper, axle, bearings and mounting bolts."
+        }
+      ]
+    },
+    "outcomes": {
+      "title": "How manufacturers put vehicle data to work",
+      "items": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "quote",
+          "quote": "We selected Ravity because of their existing knowledge and capability around using telematics data to understand road conditions and other use cases.",
+          "author": "Global OEM innovation team"
+        },
+        {
+          "type": "story",
+          "title": "Standardizing parts across models",
+          "description": "A global OEM compared component performance, failures and their effects across vehicle models. Ravity helped the team identify parts it could standardize to speed up engineering and improve reliability."
+        },
+        {
+          "type": "story",
+          "title": "Powertrains for local markets",
+          "description": "An automaker used Ravity’s Mission Profile data to understand how customers drive in France, Morocco and Egypt. The team tailored products to local needs, improving performance and durability."
+        },
+        {
+          "type": "story",
+          "title": "Faster feature releases",
+          "description": "An OEM using Ravity shortened the time to market for new features by 10% and improved first-year reliability metrics by 8%."
+        },
+        {
+          "type": "stats",
+          "stats": [
+            {
+              "value": "1 Million+",
+              "label": "Vehicle models integrated"
+            },
+            {
+              "value": "1.2 Billion+",
+              "label": "KPIs analyzed daily"
+            }
+          ]
+        }
+      ]
+    },
+    "cta": {
+      "title": "Request a personalized demo",
+      "description": "See how Ravity can help your engineering team make decisions faster and shorten development cycles.",
+      "button": "Request Demo",
+      "href": "/request-demo"
+    }
+  },
+  "ev-intelligence": {
+    "name": "EV Intelligence",
+    "hero": {
+      "title": "Keep electric vehicles healthy and on the road",
+      "description": "Monitor battery, motor and charger health across every electric vehicle, and act before a fault strands a rider or turns into a warranty claim."
+    },
+    "challenges": {
+      "title": "Why EV service is still reactive",
+      "description": "Electric vehicles depend on a few high-value parts, yet most service teams only find out about a problem once something has failed.",
+      "items": [
+        {
+          "title": "Service starts at the breakdown",
+          "description": "Workshops learn of a problem only after a complaint, a fault code or a vehicle that won’t move."
+        },
+        {
+          "title": "Faults that won’t reproduce",
+          "description": "Intermittent faults depend on load, temperature, charging pattern and software version, so they hide in the workshop."
+        },
+        {
+          "title": "High-value parts",
+          "description": "Battery, traction motor and charger are the most expensive warranty parts in the vehicle."
+        }
+      ]
+    },
+    "platform": {
+      "title": "AI Connected Mobility Platform",
+      "subtitle": "Watch every cell, motor and charger",
+      "description": "Ravity analyzes connected EV data to track health, predict faults and prepare the workshop before the vehicle arrives.",
+      "tabs": [
+        {
+          "label": "Battery Health and Prognosis",
+          "title": "Battery Health and Prognosis",
+          "description": "Track state of health and charging behaviour for every pack, forecast degradation and compare battery performance across models to refine specifications sooner.",
+          "asset": "interfaces/products/battery-prognosis.webp",
+          "alt": "Battery module performance with voltage and temperature readings."
+        },
+        {
+          "label": "EV Digital Twin",
+          "title": "EV Digital Twin",
+          "description": "A time-series replica of each vehicle that combines its signals, charging history and operating conditions, for faster diagnosis and better design.",
+          "asset": "interfaces/products/digital-twin.webp",
+          "alt": "A digital twin of an electric vehicle with its systems and signals."
+        },
+        {
+          "label": "EV Predictive Maintenance",
+          "title": "EV Predictive Maintenance",
+          "description": "Predict faults in the battery, traction motor, motor controller, charger and DC-DC converter, and tell the workshop which parts and skills to have ready before the vehicle arrives.",
+          "asset": "interfaces/products/predictive-maintenance.webp",
+          "alt": "Predicted maintenance alerts for an electric vehicle."
+        },
+        {
+          "label": "Charging Analytics",
+          "title": "Charging Analytics",
+          "description": "See how, where and when vehicles charge, and how charging patterns affect range, battery life and faults.",
+          "asset": "walkthrough.webp",
+          "alt": "Charging sessions and battery behaviour across vehicles."
+        },
+        {
+          "label": "Battery Passport",
+          "title": "Battery Passport",
+          "description": "Keep a verifiable battery record from manufacture to end of life, for regulation and second-life use.",
+          "asset": "interfaces/products/battery-passport.webp",
+          "alt": "A battery passport with a pack’s history and records.",
+          "link": {
+            "href": "/product/compliance-and-sustainability",
+            "label": "See it under Compliance & Sustainability"
+          }
+        }
+      ]
+    },
+    "outcomes": {
+      "label": "Compatibility",
+      "title": "What it works with",
+      "items": [
+        {
+          "type": "story",
+          "title": "Telematics units",
+          "description": "Devices on 2G and 4G networks."
+        },
+        {
+          "type": "story",
+          "title": "Battery and vehicle signals",
+          "description": "Battery management and CAN signals."
+        },
+        {
+          "type": "story",
+          "title": "Fault events",
+          "description": "Diagnostic trouble codes and fault events."
+        },
+        {
+          "type": "story",
+          "title": "Service records",
+          "description": "Job cards, warranty claims and service history."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Request a personalized demo",
+      "description": "See how Ravity can help you keep electric vehicles healthy and on the road.",
+      "button": "Request Demo",
+      "href": "/request-demo"
+    }
+  },
+  "fleet-optimization": {
+    "name": "Fleet Optimization",
+    "hero": {
+      "title": "Keep more vehicles on the road",
+      "description": "rfleet.ai, Ravity’s fleet platform, uses AI agents to improve vehicle performance and cut operating costs across mixed fleets, on any telematics device."
+    },
+    "challenges": {
+      "title": "Making sense of fleet data",
+      "description": "Traditional telematics can produce more data than operators can interpret. A shortage of skilled analysts makes it harder to decide where to act.",
+      "items": [
+        {
+          "title": "Gaps in fleet visibility",
+          "description": "Mixed fleets make it hard to monitor vehicle health and operating efficiency in real time."
+        },
+        {
+          "title": "Unplanned maintenance",
+          "description": "Unexpected repairs and breakdowns strain budgets and disrupt operations."
+        },
+        {
+          "title": "Driver safety",
+          "description": "Inconsistent monitoring of driving behavior creates safety risks and makes compliance harder."
+        }
+      ]
+    },
+    "platform": {
+      "title": "AI Connected Mobility Platform",
+      "subtitle": "Act on fleet data sooner",
+      "description": "Ravity combines advanced analytics, generative AI and AI agents to help fleet managers identify problems and decide when to intervene.",
+      "tabs": [
+        {
+          "label": "rfleet.ai",
+          "title": "rfleet.ai",
+          "description": "One platform for manufacturer and aftermarket data. Works with leading telematics devices, so you can add Ravity without replacing hardware.",
+          "asset": "interfaces/products/fleet-platform.webp",
+          "alt": "A fleet map tracks vehicles in transit, with speed, fuel level and estimated arrival for the selected vehicle.",
+          "link": {
+            "href": "https://rfleet.ai",
+            "label": "Visit rfleet.ai",
+            "external": true
+          }
+        },
+        {
+          "label": "Driver Analytics",
+          "title": "Driver Analytics",
+          "description": "Identify driving patterns that affect fuel use, emissions and vehicle utilization. Tailor coaching to each driver to improve safety and efficiency.",
+          "asset": "interfaces/products/driver-analytics.webp",
+          "alt": "A driver’s score and acceleration, braking and speed metrics alongside a trip map."
+        },
+        {
+          "label": "Predictive Maintenance",
+          "title": "Predictive Maintenance",
+          "description": "Analyze vehicle performance and diagnostic patterns to anticipate repairs. Schedule maintenance before failures occur to increase uptime and reduce emergency repair costs.",
+          "asset": "interfaces/products/predictive-maintenance.webp",
+          "alt": "A maintenance alert with speed history and a map of where the issue occurred."
+        },
+        {
+          "label": "Mobile Application",
+          "title": "Mobile Application",
+          "description": "Give fleet managers and drivers real-time access to vehicle status, maintenance alerts and performance metrics on their phones.",
+          "asset": "interfaces/products/mobile-application.webp",
+          "alt": "A fleet list alongside a selected vehicle’s live location, fuel and speed."
+        },
+        {
+          "label": "Fleet Sage",
+          "title": "Fleet Sage",
+          "description": "Ask about your fleet in plain language: where utilisation is slipping, which vehicles need service, which drivers need coaching.",
+          "asset": "interfaces/sage/fleet-sage.webp",
+          "alt": "Fleet Sage answering questions about fleet utilisation, service and drivers.",
+          "link": {
+            "href": "/platform/sage-ai",
+            "label": "Learn about Sage AI"
+          }
+        },
+        {
+          "label": "AI Fleet Manager",
+          "title": "AI Fleet Manager",
+          "description": "",
+          "plate": "fleet",
+          "outcomes": [
+            "A team of AI agents that watch your fleet around the clock, find incidents and track each one until it’s fixed.",
+            "Every incident comes with its severity and the next step: start a fix, assign it, snooze it or mark it done."
+          ],
+          "agents": [
+            {
+              "title": "Fuel Agent",
+              "description": "Tracks fuel used and fuel efficiency per vehicle, flags sudden fuel drops and excess idling, and shows where to save."
+            },
+            {
+              "title": "Driver Behaviour Agent",
+              "description": "Watches harsh braking, harsh acceleration and speeding, scores each driver and sets coaching priorities."
+            },
+            {
+              "title": "Vehicle Utilisation Agent",
+              "description": "Finds vehicles that sit idle or run under capacity, and recommends where to reassign them to raise fleet utilisation."
+            },
+            {
+              "title": "Maintenance Agent",
+              "description": "Reads fault codes and vehicle health, predicts failures and schedules service before a breakdown."
+            }
+          ],
+          "heading": "Agents that run your fleet"
+        }
+      ]
+    },
+    "outcomes": {
+      "title": "How global fleets use Ravity",
+      "items": [
+        {
+          "type": "story",
+          "title": "More efficient last-mile delivery",
+          "description": "A fleet management company used Ravity’s driver analytics and predictive maintenance tools to reduce downtime by 10% and increase productivity by 15%."
+        },
+        {
+          "type": "story",
+          "title": "One platform for a mixed fleet",
+          "description": "A logistics provider brought 10,000 vehicles from several manufacturers onto one system. Fuel costs fell by 8% and maintenance by 12%."
+        },
+        {
+          "type": "stats",
+          "stats": [
+            {
+              "value": "50+",
+              "label": "Vehicle models integrated"
+            },
+            {
+              "value": "10 Thousand+",
+              "label": "Vehicles"
+            },
+            {
+              "value": "50M+ km",
+              "label": "Driving distance analyzed daily"
+            }
+          ]
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "story",
+          "title": "Coaching drivers",
+          "description": "A delivery company cut harsh driving events by 65% and accident rates by 10% while improving fuel economy."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Request a personalized demo",
+      "description": "See how Ravity can help your team simplify day-to-day fleet operations.",
+      "button": "Request Demo",
+      "href": "/request-demo"
+    }
+  },
+  "customer-experience": {
+    "name": "Customer Experience",
+    "hero": {
+      "title": "Personalize the ownership experience",
+      "description": "Tailor service to each driver to improve satisfaction, strengthen loyalty and build trust in your brand."
+    },
+    "challenges": {
+      "title": "What drivers expect from vehicle ownership",
+      "description": "Owners expect personalized service, early warnings and consistent support from the day they buy a vehicle.",
+      "items": [
+        {
+          "title": "Reactive service",
+          "description": "Unexpected failures frustrate drivers and damage trust in the brand."
+        },
+        {
+          "title": "Disconnected teams",
+          "description": "Gaps between sales, service and support leave customers with an inconsistent experience."
+        },
+        {
+          "title": "Higher expectations",
+          "description": "Drivers measure automotive experiences against the best digital services they use."
+        }
+      ]
+    },
+    "platform": {
+      "title": "AI Connected Mobility Platform",
+      "subtitle": "Anticipate what drivers need",
+      "description": "Sage AI analyzes connected vehicle data to help you anticipate needs, prevent problems and personalize service. That can strengthen loyalty and increase customer lifetime value.",
+      "tabs": [
+        {
+          "label": "Connected App",
+          "title": "Connected App",
+          "description": "Launch a customer app quickly with remote controls, geofencing, safety alerts and personalised services that earn subscription revenue.",
+          "asset": "interfaces/products/customer-mobile-app.webp",
+          "alt": "Two mobile screens show driving insights and the vehicle’s location."
+        },
+        {
+          "label": "Predictive Service",
+          "title": "Predictive Service",
+          "description": "Detect problems in vehicle performance data and contact owners before a breakdown.",
+          "asset": "interfaces/products/predictive-intelligence.webp",
+          "alt": "Predicted failure risk with battery voltage, temperature and trip history."
+        },
+        {
+          "label": "Connected Vehicle Service",
+          "title": "Connected Vehicle Service",
+          "description": "Connect live vehicle health data with dealer operations to book appointments automatically, ensure parts are available and keep customers informed.",
+          "comingSoon": true,
+          "mediaText": "Coming soon. Are you ready? Stay tuned!",
+          "asset": "interfaces/concepts/connected-vehicle-service.webp",
+          "alt": "A vehicle linked to a service appointment on a calendar."
+        },
+        {
+          "label": "Connected Test Drive",
+          "title": "Connected Test Drive",
+          "description": "Show prospective buyers how they drove, which features they used and what ownership would cost, from the test drive itself.",
+          "mediaText": "Analytics · Backend services · Front-end",
+          "asset": "interfaces/concepts/test-drive-analytics.webp",
+          "alt": "A car tracing a driving route past marked checkpoints."
+        },
+        {
+          "label": "Connected Garages",
+          "title": "Connected Garages",
+          "description": "Prepare vehicle health reports, forecast parts and plan repairs, so garages diagnose faster and order parts before the vehicle arrives.",
+          "comingSoon": true,
+          "mediaText": "Coming soon. Are you ready? Stay tuned!",
+          "asset": "interfaces/concepts/connected-garages.webp",
+          "alt": "A car on a garage lift beside a diagnostic display."
+        },
+        {
+          "label": "Driver Coaching",
+          "title": "Driver Coaching",
+          "description": "Tailor tips and feature tutorials to how each person drives, so owners discover features and drive more safely.",
+          "asset": "interfaces/solutions/driver-coaching.webp",
+          "alt": "A driving leaderboard and a chart showing one driver’s scores across several behaviors."
+        },
+        {
+          "label": "Voice of Customer",
+          "title": "Voice of Customer",
+          "description": "Link customer feedback to vehicle data to see where to improve and how campaigns change behaviour.",
+          "comingSoon": true,
+          "mediaText": "Coming soon",
+          "asset": "interfaces/concepts/voice-of-customer.webp",
+          "alt": "A voice waveform connected to a vehicle profile."
+        }
+      ]
+    },
+    "outcomes": {
+      "title": "How automakers support owners",
+      "items": [
+        {
+          "type": "story",
+          "title": "More engagement in the owner app",
+          "description": "A premium brand added Ravity to its app. Tutorials and tips based on real vehicle use raised app engagement 3.2 times."
+        },
+        {
+          "type": "story",
+          "title": "Predictive service for a premium brand",
+          "description": "A luxury automaker uses Ravity to spot potential issues across its connected fleet. Contacting owners early has improved customer satisfaction scores."
+        },
+        {
+          "type": "story",
+          "title": "Connected accessories",
+          "description": "A manufacturer launched connected services for its aftermarket products. Subscriptions rose and fewer parts failed."
+        },
+        {
+          "type": "stats",
+          "stats": [
+            {
+              "value": "5+",
+              "label": "Customers"
+            },
+            {
+              "value": "4",
+              "label": "Continents"
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "Using Ravity platform we could significantly fast track the integration of accessories into our SDV vehicles at an appropriate price; 4 times lower than competition cost.",
+          "author": "Head of Engineering, Global OEM"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Request a personalized demo",
+      "description": "See how Ravity can help you offer more personal service throughout vehicle ownership.",
+      "button": "Request Demo",
+      "href": "/request-demo"
+    }
+  },
+  "compliance-and-sustainability": {
+    "name": "Compliance & Sustainability",
+    "hero": {
+      "title": "Track compliance with connected vehicle data",
+      "description": "Monitor how vehicles perform on the road to meet regulatory requirements and advance your sustainability goals."
+    },
+    "challenges": {
+      "title": "Keeping up with changing regulations",
+      "description": "Automakers face increasingly complex rules for emissions, safety, privacy and sustainability. Addressing compliance issues only after they arise can be costly.",
+      "items": [
+        {
+          "title": "Changing requirements",
+          "description": "Regulatory requirements vary across markets and change over time."
+        },
+        {
+          "title": "Emissions on the road",
+          "description": "Emissions tests can give different results from everyday driving."
+        },
+        {
+          "title": "Environmental impact",
+          "description": "Manufacturers face pressure to reduce the environmental impact of a vehicle over its entire life."
+        }
+      ]
+    },
+    "platform": {
+      "title": "AI Connected Mobility Platform",
+      "subtitle": "Monitor compliance and environmental performance",
+      "description": "Ravity helps you monitor and report on vehicle performance, address potential compliance issues early and identify ways to reduce environmental impact.",
+      "tabs": [
+        {
+          "label": "Real-Time Compliance",
+          "title": "Real-Time Compliance",
+          "description": "Track emissions, safety and operating conditions against regulatory standards. Receive alerts when the system detects a potential compliance issue.",
+          "asset": "interfaces/products/real-time-compliance.webp",
+          "alt": "A vehicle’s location and fleet record alongside emissions, safety and operating hours checks."
+        },
+        {
+          "label": "Streamlined Recall",
+          "title": "Streamlined Recall",
+          "description": "Use component and manufacturing records to identify the vehicles affected by a defect and target recalls more precisely.",
+          "comingSoon": true,
+          "mediaText": "Coming soon. Are you ready? Stay tuned!",
+          "asset": "interfaces/concepts/streamlined-recall.webp",
+          "alt": "A brake component linked to the affected vehicles in a fleet."
+        },
+        {
+          "label": "Emission Analytics",
+          "title": "Emission Analytics",
+          "description": "Measure emissions in everyday driving. Use verified data to assess environmental impact, document compliance and guide carbon reduction programs.",
+          "asset": "interfaces/products/emission-analytics.webp",
+          "alt": "A route map compares CO₂ emissions, distance, drive time and speed for two trips."
+        },
+        {
+          "label": "Battery Passport",
+          "title": "Battery Passport",
+          "description": "Maintain battery records from manufacturing through end of life to support regulatory compliance and circular economy initiatives.",
+          "asset": "interfaces/products/battery-passport.webp",
+          "alt": "A battery passport shows the pack, its identity and cell specifications."
+        },
+        {
+          "label": "Carbon Footprint",
+          "title": "Carbon Footprint",
+          "description": "Measure actual emissions and energy use across operations, and use verified data in sustainability reports.",
+          "asset": "interfaces/concepts/carbon-footprint.webp",
+          "alt": "A vehicle leaves a trail of emissions readings on a forest road."
+        }
+      ]
+    },
+    "outcomes": {
+      "title": "How manufacturers track compliance",
+      "items": [
+        {
+          "type": "stats",
+          "stats": [
+            {
+              "value": "5+",
+              "label": "Customers"
+            },
+            {
+              "value": "4",
+              "label": "Continents"
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "Ravity's compliance monitoring solution has transformed a cost center into a strategic advantage. We're now identifying vehicle optimization opportunities months before our competitors.",
+          "author": "Compliance Director, European Automaker"
+        },
+        {
+          "type": "story",
+          "title": "Emissions analysis in the UK",
+          "description": "The UK government compared on-road emissions with WLTP test results for its net zero goals. Ravity measured real-world emissions and found their causes."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Request a personalized demo",
+      "description": "See how Ravity can support your compliance and sustainability programs.",
+      "button": "Request Demo",
+      "href": "/request-demo"
+    }
+  }
+}

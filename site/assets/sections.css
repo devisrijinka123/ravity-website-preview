@@ -1,0 +1,360 @@
+/* The platform media and the solutions list share a column line. */
+.platform,
+.solutions {
+  --preview-width: 54%;
+  --section-gap: 7%;
+  --travel: cubic-bezier(0.22, 0.68, 0.24, 1);
+}
+.layer-layout,
+.solutions-show {
+  display: grid;
+  gap: var(--section-gap);
+}
+.layer-layout {
+  grid-template-columns: var(--preview-width) minmax(0, 1fr);
+  align-items: stretch;
+}
+.platform .visuals {
+  --caption: clamp(40px, 3.65vw, 65px);
+  position: relative;
+  width: 100%;
+  align-self: center;
+  aspect-ratio: auto;
+  overflow: visible;
+  background: none;
+}
+.platform .visuals::before {
+  content: '';
+  display: block;
+  position: static;
+  aspect-ratio: 3/2;
+  margin-bottom: var(--caption);
+  background: none;
+}
+.platform [data-art],
+.platform [data-vehicle] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.platform [data-art] {
+  animation: reveal-layer 0.5s var(--travel);
+}
+@keyframes reveal-layer {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+.vehicle-model {
+  isolation: isolate;
+  background: radial-gradient(ellipse, #142840 0, transparent 72%);
+}
+.vehicle-model::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(#ffffff0e 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff0e 1px, transparent 1px);
+  background-size: 8.333% 11.11%;
+  mask-image: radial-gradient(ellipse, black 24%, transparent 73%);
+}
+.platform [data-vehicle] {
+  background: url(vehicle.webp) center/contain no-repeat;
+}
+.platform [data-vehicle][tabindex='0'] {
+  cursor: grab;
+}
+.platform [data-vehicle][tabindex='0']:active {
+  cursor: grabbing;
+}
+.rotation-tip {
+  position: absolute;
+  inset: auto 0 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #a1adbb;
+  font-size: clamp(12px, 0.95vw, 16px);
+  letter-spacing: -0.01em;
+  pointer-events: none;
+}
+.rotation-tip span + span,
+[data-vehicle]:focus-visible + .rotation-tip span:first-of-type {
+  display: none;
+}
+[data-vehicle]:focus-visible + .rotation-tip span + span {
+  display: inline;
+}
+/* Keep the accordion anchored while a different description opens. */
+.layer-controls {
+  display: grid;
+}
+.layer {
+  --number: clamp(30px, 2.7vw, 52px);
+  display: grid;
+  grid-template-rows: 1fr auto;
+  border-top: 1px solid var(--line);
+}
+.layer:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.platform .layer-button {
+  display: grid;
+  grid-template-columns: var(--number) minmax(0, 1fr) auto;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  gap: 0;
+  padding-block: clamp(17px, 1.45vw, 28px);
+  color: #aeb8c4;
+  font-size: clamp(21px, 1.95vw, 37px);
+  font-weight: 450;
+  letter-spacing: -0.033em;
+  transition: color 0.25s;
+}
+.platform .layer-button .mono {
+  font-size: clamp(11px, 0.85vw, 14px);
+  color: #909dae;
+  transition: color 0.25s;
+}
+.layer-button .vertical {
+  transform-origin: center;
+  transition:
+    opacity 0.26s,
+    transform 0.38s var(--travel);
+}
+.platform .layer-button:is(:hover, :focus-visible, [aria-expanded='true']) {
+  color: #ffffff;
+}
+.platform .layer-button[aria-expanded='true'] .mono {
+  color: var(--accent);
+}
+.layer-button[aria-expanded='true'] .vertical {
+  opacity: 0;
+  transform: rotate(90deg);
+}
+.layer .layer-copy {
+  display: grid;
+  grid-template-rows: 1fr;
+  animation: none;
+  padding: 0 0 0 var(--number);
+  opacity: 1;
+  transition:
+    grid-template-rows 0.42s var(--travel),
+    opacity 0.25s 0.11s;
+}
+.layer .layer-copy[hidden] {
+  display: grid !important;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition-delay: 0s;
+}
+.layer-copy > div {
+  min-height: 0;
+  overflow: clip;
+  overflow-clip-margin: 9px;
+}
+.layer .layer-copy p {
+  margin: 0;
+  max-width: 28em;
+  font-size: clamp(16px, 1.18vw, 22px);
+  line-height: 1.5;
+  color: var(--muted);
+}
+.layer-copy .text-link {
+  margin: clamp(16px, 1.4vw, 30px) 0 clamp(25px, 2.9vw, 56px);
+  color: white;
+  font-size: clamp(14px, 1.05vw, 19px);
+}
+
+/* Every team name links directly to its page. The adjacent preview can
+   also be browsed independently, including with touch and keyboard. */
+.solutions-show {
+  grid-template-columns: minmax(0, 1fr) var(--preview-width);
+  align-items: stretch;
+}
+.solutions-list {
+  display: grid;
+  grid-template-rows: repeat(6, 1fr);
+}
+.solutions-list .row-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: clamp(15px, 1.25vw, 25px) 3px clamp(15px, 1.25vw, 25px) 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: clamp(20px, 1.8vw, 34px);
+  font-weight: 440;
+  letter-spacing: -0.03em;
+  line-height: 1.22;
+  text-wrap: balance;
+  transition: color 0.25s;
+}
+.solutions-list .row-link:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.solutions-list .row-link::before {
+  position: absolute;
+  content: '';
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 1px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.36s var(--travel);
+}
+.solutions-list .row-link[data-active]::before {
+  transform: scaleX(1);
+}
+.solutions-list .row-link:is([data-active], :hover, :focus-visible) {
+  color: var(--ink);
+}
+.solutions-list .row-link .icon {
+  color: #7087a3;
+  transition:
+    transform 0.3s var(--travel),
+    color 0.22s;
+}
+.solutions-list .row-link:is([data-active], :hover, :focus-visible) .icon {
+  color: var(--accent);
+}
+.solutions-list .row-link:is(:hover, :focus-visible) .icon {
+  transform: translate(2px, -2px);
+}
+.demo-preview {
+  --round: clamp(38px, 3.1vw, 52px);
+  --controls-gap: 9px;
+  --caption-size: max(var(--round), 41px);
+  --spacing: clamp(16px, 1.35vw, 28px);
+  position: relative;
+  align-self: center;
+}
+.preview-controls .round {
+  width: var(--round);
+  height: var(--round);
+}
+.preview-controls {
+  z-index: 2;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  height: var(--caption-size);
+  align-items: center;
+  gap: var(--controls-gap);
+}
+@media (min-width: 741px) and (max-width: 1023px), (max-width: 460px) {
+  .layer .layer-copy p {
+    min-height: 3lh;
+  }
+}
+@media (max-width: 1120px) {
+  .platform,
+  .solutions {
+    --section-gap: 5%;
+    --preview-width: 52%;
+  }
+  .platform .layer-button {
+    padding-block: 16px;
+  }
+  .layer-copy .text-link {
+    margin: 16px 0 23px;
+  }
+  .layer .layer-copy p {
+    font-size: 15px;
+  }
+  .solutions-list .row-link {
+    padding-block: 14px;
+  }
+}
+@media (max-width: 940px) {
+  .platform,
+  .solutions {
+    --section-gap: 4.5%;
+    --preview-width: 51%;
+  }
+  .platform .layer-button,
+  .solutions-list .row-link {
+    font-size: 19px;
+  }
+  .platform .layer-button {
+    padding-block: 14px;
+  }
+  .layer {
+    --number: 26px;
+  }
+  .layer .layer-copy p {
+    font-size: 14.5px;
+  }
+  .demo-preview {
+    --round: 36px;
+    --controls-gap: 6px;
+  }
+  .solutions-list .row-link {
+    padding-block: 11px;
+  }
+}
+@media (max-width: 740px) {
+  .platform .layer-layout,
+  .solutions-show {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 27px;
+  }
+  .platform .visuals {
+    --caption: 38px;
+  }
+  .platform .layer-button {
+    font-size: clamp(20px, 5.2vw, 24px);
+    padding-block: 19px;
+  }
+  .layer {
+    --number: 30px;
+  }
+  .layer .layer-copy p {
+    font-size: 15px;
+  }
+  .layer-copy .text-link {
+    margin: 16px 0 28px;
+  }
+  .demo-preview {
+    grid-row: 1;
+    --round: 40px;
+    --spacing: 14px;
+  }
+  .solutions-list .row-link {
+    font-size: clamp(19px, 4.8vw, 24px);
+    padding-block: 19px;
+  }
+}
+@media (max-width: 480px) {
+  .solutions-list {
+    grid-template-rows: auto;
+  }
+  .demo-preview {
+    --round: 38px;
+    --controls-gap: 6px;
+  }
+}
+@media (max-width: 380px) {
+  .platform .layer-button {
+    font-size: 19px;
+  }
+  .layer {
+    --number: 25px;
+  }
+  .solutions-list .row-link {
+    font-size: 18px;
+  }
+}

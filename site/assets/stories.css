@@ -1,0 +1,230 @@
+@font-face {
+  font-family: Newsreader;
+  src: url(fonts/newsreader.woff2) format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+.story-reader {
+  --story-rail: 29%;
+  --story-bar: 48px;
+  --story-space: clamp(42px, 4.4vw, 84px);
+  --story-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  background: #f2f4f7;
+}
+.home-numbers + .story-reader {
+  margin-top: calc(var(--gap) * 0.64);
+}
+.story-reader + .news {
+  border-top: 0;
+}
+.story-layout {
+  display: grid;
+  grid-template-columns: var(--story-rail) minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  padding-block: clamp(76px, 7.7vw, 144px);
+}
+.story-layout .kicker {
+  grid-area: 1 / 1;
+  align-self: start;
+  margin-top: 0.5em;
+  padding-right: 18%;
+}
+.story-layout .text-link {
+  grid-area: 2 / 1;
+  justify-self: start;
+  min-height: var(--story-bar);
+}
+.story-voices {
+  grid-area: 1 / 2 / 3 / 3;
+  display: grid;
+}
+.story-reader [data-slide] {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  row-gap: var(--story-space);
+  margin: 0;
+  min-width: 0;
+}
+/* Stack all slides to preserve the longest quote's height on each screen.
+   Only the visible story participates in interaction and the reading order. */
+.story-reader [data-slide][hidden] {
+  display: grid !important;
+  visibility: hidden;
+  pointer-events: none;
+}
+.story-reader blockquote {
+  font-family: Newsreader, 'Times New Roman', serif;
+  font-size: clamp(35px, 3.48vw, 69px);
+  line-height: 1.13;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  letter-spacing: -0.029em;
+  text-wrap: balance;
+  max-width: 20.4em;
+  padding-right: 0.8em;
+  text-indent: -0.36em;
+}
+.story-reader figcaption {
+  display: grid;
+  align-content: center;
+  min-height: var(--story-bar);
+  margin: 0;
+  gap: 0.1em 0.8em;
+  color: var(--ink);
+  font-size: clamp(16px, 1.19vw, 22px);
+  line-height: 1.35;
+  font-weight: 525;
+  letter-spacing: -0.02em;
+}
+.story-reader figcaption span + span {
+  font-size: 0.92em;
+  font-weight: 415;
+  color: var(--muted);
+}
+.story-series figcaption {
+  padding-right: 204px;
+}
+.story-controls {
+  grid-area: 2 / 2;
+  position: relative;
+  z-index: 1;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.story-controls button {
+  display: grid;
+  place-items: center;
+  width: var(--story-bar);
+  height: var(--story-bar);
+}
+.story-controls button .icon {
+  stroke-width: 1.3;
+}
+.story-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.78em;
+  font:
+    400 14px/1 Plex,
+    monospace;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.story-count [data-count] {
+  color: var(--ink);
+}
+.story-count i {
+  width: 1px;
+  height: 0.94em;
+  transform: skew(-19deg);
+  background: var(--muted);
+  opacity: 0.65;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story-controls button .icon {
+    transition: transform 0.28s var(--story-ease);
+  }
+  .story-controls [data-prev]:hover .icon {
+    transform: translateX(-4px);
+  }
+  .story-controls [data-next]:hover .icon {
+    transform: translateX(4px);
+  }
+  .story-controls button:active .icon {
+    transform: scale(0.87);
+  }
+  .story-series [data-slide][hidden] {
+    transition: visibility 0s linear 0.14s;
+  }
+  .story-series blockquote,
+  .story-series figcaption {
+    transition:
+      opacity 0.3s ease 0.14s,
+      transform 0.48s var(--story-ease) 0.14s;
+  }
+  .story-series figcaption {
+    transition-delay: 0.225s;
+  }
+  .story-series [hidden] blockquote,
+  .story-series [hidden] figcaption {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.14s ease;
+  }
+}
+@media (max-width: 1023px) {
+  .story-reader {
+    --story-rail: 29%;
+    --story-bar: 44px;
+  }
+  .story-layout .kicker {
+    padding-right: 9%;
+    font-size: 11px;
+  }
+  .story-series figcaption {
+    padding-right: 160px;
+  }
+  .story-controls {
+    gap: 5px;
+  }
+}
+@media (max-width: 740px) {
+  .story-reader {
+    --story-space: 30px;
+  }
+  .story-layout {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto auto;
+    padding-block: 48px;
+  }
+  .story-layout .kicker {
+    align-self: center;
+    padding: 0;
+    margin: 0;
+    font-size: 11px;
+  }
+  .story-voices {
+    grid-area: 2 / 1 / 3 / 3;
+    margin: 34px 0 24px;
+  }
+  .story-reader blockquote {
+    font-size: clamp(28px, 7.5vw, 40px);
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    text-indent: 0;
+    padding-right: 0;
+  }
+  .story-reader figcaption {
+    padding-right: 0;
+    min-height: auto;
+  }
+  .story-layout .text-link {
+    grid-area: 3 / 1 / 4 / 3;
+  }
+  .story-controls {
+    grid-area: 1 / 2;
+    gap: 0;
+    margin-right: 0;
+  }
+  .story-controls button .icon {
+    width: 22px;
+  }
+  .story-count {
+    font-size: 12px;
+    gap: 0.55em;
+  }
+}
+@media (max-width: 380px) {
+  .story-layout .kicker {
+    font-size: 10.5px;
+    gap: 7px;
+  }
+  .story-reader blockquote {
+    font-size: 26px;
+  }
+}

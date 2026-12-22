@@ -1,0 +1,397 @@
+/* Detail pages share the heading column with the product preview. */
+.overview .term {
+  white-space: nowrap;
+}
+.overview .articles {
+  column-gap: 2%;
+  row-gap: 0;
+}
+.overview article {
+  padding-block-start: 20px;
+  border-color: #c7ced7;
+}
+.overview article > .mono {
+  display: block;
+  font-size: clamp(11px, 0.85vw, 14px);
+  letter-spacing: 0.055em;
+}
+.overview h3 {
+  max-width: 19em;
+  margin: clamp(24px, 2.1vw, 42px) 0 13px;
+  font-size: clamp(23px, 1.9vw, 36px);
+  line-height: 1.15;
+}
+.overview article :is(p, ul) {
+  max-width: 32em;
+  padding-right: 4%;
+  font-size: clamp(16px, 1.12vw, 21px);
+}
+.overview article .bullets {
+  color: var(--muted);
+  align-self: start;
+  margin-top: 12px;
+}
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 961px) {
+    .overview article {
+      display: grid;
+      grid-row: span 4;
+      grid-template-rows: subgrid;
+    }
+  }
+}
+@media (max-width: 960px) {
+  .overview .articles {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 26px;
+  }
+  .overview article {
+    display: grid;
+    grid-template-columns: 9% 31% minmax(0, 1fr);
+    gap: 0 4%;
+    padding-top: 24px;
+  }
+  .overview article > .mono {
+    padding-top: 4px;
+  }
+  .overview h3 {
+    margin: 0;
+    font-size: 21px;
+  }
+  .overview article :is(p, ul) {
+    grid-column: 3;
+    max-width: none;
+    padding-right: 0;
+  }
+}
+@media (max-width: 660px) {
+  .overview article {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 16px;
+    padding-top: 20px;
+  }
+  .overview article > .mono {
+    grid-area: 1/2;
+  }
+  .overview h3 {
+    grid-area: 1/1;
+    font-size: clamp(21px, 5.7vw, 26px);
+  }
+  .overview article :is(p, ul) {
+    grid-column: 1/-1;
+  }
+  .overview article .bullets {
+    margin: 0;
+  }
+}
+
+/* The index never needs horizontal scrolling. Selection is visible by
+   position and shape as well as by color. */
+[data-tabs] .tabbar {
+  display: grid;
+  grid-template-columns: repeat(var(--tab-count), minmax(0, 1fr));
+  gap: 0;
+  border: 0;
+  overflow: visible;
+}
+[data-tabs] .tabbar button {
+  display: flex;
+  position: relative;
+  min-width: 0;
+  letter-spacing: -0.019em;
+  font-weight: 500;
+  scroll-margin-block: 10px;
+  white-space: normal;
+  line-height: 1.24;
+  transition: color 0.22s;
+}
+[data-tabs] .tabbar button::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  background: var(--accent);
+  width: 100%;
+  height: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+[data-tabs] .tabbar button[aria-selected='true']::after {
+  transform: scaleX(1);
+}
+[data-tabs] .tabbar button:focus-visible {
+  z-index: 1;
+  outline-width: 2px;
+  outline-offset: 3px;
+}
+[data-tabs] .tab-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+[data-tabs] .tab-index {
+  font-size: clamp(11px, 0.85vw, 15px);
+  line-height: 1;
+  transition: color 0.2s;
+}
+[data-tabs] [role='tabpanel'] {
+  animation-duration: 0.3s;
+  scroll-margin-top: 16px;
+}
+.features .tabbar {
+  border-bottom: 1px solid #c6cdd6;
+  column-gap: clamp(14px, 2vw, 38px);
+}
+.features .tabbar button {
+  flex-direction: column;
+  align-items: start;
+  gap: 12px;
+  padding-block: 10px 20px;
+  font-size: clamp(15px, 1.22vw, 23px);
+}
+.features .tabbar button::after {
+  bottom: -1px;
+}
+.features .tabbar .icon {
+  position: absolute;
+  top: 7px;
+  right: 2px;
+  color: #cb1963;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+}
+.features .tabbar button:is([aria-selected='true'], :focus-visible) .icon {
+  opacity: 1;
+  transform: none;
+}
+.features .tabbar button[aria-selected='true'] .tab-index {
+  color: #b61659;
+}
+@media (hover: hover) {
+  .features .tabbar button:hover {
+    color: var(--ink);
+  }
+}
+
+.features .feature-split {
+  grid-template-columns: 30% minmax(0, 1fr);
+  gap: 4%;
+  padding-top: clamp(42px, 4vw, 78px);
+}
+.features .feature-copy {
+  padding-bottom: 40px;
+}
+.features h3,
+.stage h3 {
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.features h3 {
+  font-size: clamp(28px, 2.54vw, 48px);
+}
+.features .feature-copy p,
+.stage p {
+  max-width: 36em;
+  margin-top: 18px;
+  font-size: clamp(16px, 1.19vw, 22px);
+}
+.features .screen {
+  min-width: 0;
+}
+.features .screen:focus-visible {
+  outline-offset: 8px;
+}
+.features .agent-feature {
+  grid-template-columns: 34% minmax(0, 1fr);
+  gap: 9%;
+}
+.features .agents > div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.features .agents > div:last-child {
+  padding-bottom: 0;
+}
+.features .agents h4 {
+  line-height: 1.24;
+}
+.features .agents .mono {
+  margin-top: 0.32em;
+}
+.features .agent-intro .bullets {
+  color: var(--muted);
+}
+.features .agent-intro .bullets li {
+  text-wrap: pretty;
+}
+
+/* Align the processing stages with the four bands of the signal drawing. */
+.stages .tabbar {
+  border-bottom: 1px solid var(--line);
+}
+.stages .tabbar button {
+  align-items: baseline;
+  padding: 15px 0 21px;
+  gap: clamp(9px, 1.1vw, 20px);
+  font-size: clamp(18px, 1.6vw, 30px);
+  color: #a6b1be;
+}
+.stages .tabbar button::after {
+  bottom: -1px;
+}
+.stages .tabbar button:is(:hover, [aria-selected='true']) {
+  color: white;
+}
+.stages .tabbar button[aria-selected='true'] .tab-index {
+  color: #ff599e;
+}
+.stages .stage {
+  grid-template-columns: minmax(0, 1fr) 44%;
+  align-items: start;
+  gap: 8%;
+  padding-block: clamp(50px, 4.8vw, 90px);
+}
+.stages h3 {
+  font-size: clamp(30px, 2.55vw, 50px);
+  max-width: 17em;
+}
+.stages .stats {
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  column-gap: 6%;
+}
+.stages .stats b {
+  font-size: clamp(36px, 4.4vw, 84px);
+  letter-spacing: -0.043em;
+  line-height: 1;
+  font-weight: 420;
+  font-variant-numeric: lining-nums;
+  margin-bottom: 0.22em;
+}
+.stages .stats span {
+  display: block;
+  max-width: 23em;
+  text-wrap: pretty;
+  line-height: 1.4;
+  font-size: clamp(15px, 1.15vw, 21px);
+}
+
+@media (min-width: 800px) and (max-width: 1100px) {
+  .features .feature-split {
+    grid-template-columns: 35% minmax(0, 1fr);
+    gap: 5%;
+  }
+  .features .feature-copy {
+    padding-bottom: 20px;
+  }
+  .features .tabbar {
+    column-gap: 14px;
+  }
+  .features h3 {
+    font-size: clamp(26px, 2.9vw, 32px);
+  }
+}
+@media (max-width: 799px) {
+  :is(.overview, .showcase, .pipeline, .results) .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 21px;
+    margin-bottom: 34px;
+  }
+  :is(.overview, .showcase, .pipeline, .results) .intro .kicker {
+    padding: 0;
+  }
+  :is(.overview, .showcase, .pipeline, .results) .intro .lede {
+    margin-top: 16px;
+  }
+  .features .tabbar {
+    grid-template-columns: 1fr;
+    border-top: 1px solid #c6cdd6;
+  }
+  .features .tabbar button {
+    flex-direction: row;
+    align-items: center;
+    padding-block: 12px;
+    gap: 14px;
+    min-height: 49px;
+    font-size: clamp(15px, 3.91vw, 18px);
+    color: #415165;
+  }
+  .features .tabbar button + button {
+    border-top: 1px solid #d2d8df;
+  }
+  .features .tabbar button[aria-selected='true'] {
+    color: var(--ink);
+  }
+  .features .tabbar button::after {
+    width: 18px;
+    bottom: 0;
+  }
+  .features .tabbar .tab-index {
+    min-width: 18px;
+    font-size: 12px;
+    text-align: center;
+  }
+  .features .tabbar .icon {
+    position: static;
+    margin-left: auto;
+    flex: none;
+  }
+  .features .feature-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding-top: 36px;
+  }
+  .features h3 {
+    font-size: clamp(28px, 7.2vw, 35px);
+    max-width: 21em;
+  }
+  .features .feature-copy {
+    padding-bottom: 0;
+  }
+  .features .feature-copy p,
+  .stage p {
+    margin-top: 15px;
+  }
+  .features .feature-copy .text-link {
+    margin-top: 12px;
+    min-height: 44px;
+  }
+  .features .agent-feature {
+    gap: 32px;
+  }
+  .features .agent-intro img {
+    margin: 0 0 16px;
+    width: min(35%, 145px);
+  }
+  .features .agents > div:first-child {
+    border-top: 1px solid #bfc7d1;
+    padding-top: 22px;
+  }
+  .features .agents h4 {
+    font-size: 19px;
+  }
+  .stages .tabbar button {
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 6px 0 16px;
+    font-size: clamp(12px, 3.49vw, 18px);
+    letter-spacing: -0.026em;
+  }
+  .stages .stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    padding-block: 36px;
+  }
+  .stages h3 {
+    font-size: clamp(28px, 6.9vw, 35px);
+  }
+  .stages .stats b {
+    font-size: clamp(36px, 10vw, 52px);
+  }
+  .stages .stats span {
+    font-size: 14px;
+  }
+}
