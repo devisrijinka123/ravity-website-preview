@@ -91,7 +91,7 @@
       "items": [
         {
           "type": "quote",
-          "quote": "The Ravity platform delivered use cases and outcomes that we had failed to achieve with industry-leading service providers. Their platform's ability to ingest data at scale and provide AI-driven, industry-focused insights is exceptional.",
+          "quote": "Ravity's platform delivered use cases and outcomes which we had failed to achieve working with industry leader service providers. Their platform capability to ingest data at scale and provide industry-focused insight is amazing.",
           "author": "Head of Quality, Global OEM"
         },
         {
@@ -102,7 +102,7 @@
               "label": "Predictions daily"
             },
             {
-              "value": "1 Billion+",
+              "value": "10 Million+",
               "label": "Trips analyzed daily"
             }
           ]
@@ -190,16 +190,6 @@
           "description": "Map relationships between vehicles and components in the bill of materials. Use those connections to select, standardize and reuse parts across vehicle generations.",
           "asset": "interfaces/products/bom-optimization.webp",
           "alt": "A bill of materials diagram connects parts across engineering and manufacturing records."
-        },
-        {
-          "label": "Component Performance",
-          "anchor": "component-performance",
-          "title": "Component Performance",
-          "description": "Compare how parts perform across vehicle platforms to refine specifications and pick components to standardise.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/component-performance.webp",
-          "alt": "A 3D brake assembly with a slotted rotor, red caliper, axle, bearings and mounting bolts."
         }
       ]
     },
@@ -234,10 +224,10 @@
           "stats": [
             {
               "value": "1 Million+",
-              "label": "Vehicle models integrated"
+              "label": "Vehicles connected"
             },
             {
-              "value": "1.2 Billion+",
+              "value": "5 Million+",
               "label": "KPIs analyzed daily"
             }
           ]
@@ -283,7 +273,7 @@
         {
           "label": "Battery Health and Prognosis",
           "title": "Battery Health and Prognosis",
-          "description": "Track state of health and charging behaviour for every pack, forecast degradation and compare battery performance across models to refine specifications sooner.",
+          "description": "Track state of health and charging behavior for every pack, forecast degradation and compare battery performance across models to refine specifications sooner.",
           "asset": "interfaces/products/battery-prognosis.webp",
           "alt": "Battery module performance with voltage and temperature readings."
         },
@@ -306,7 +296,7 @@
           "title": "Charging Analytics",
           "description": "See how, where and when vehicles charge, and how charging patterns affect range, battery life and faults.",
           "asset": "walkthrough.webp",
-          "alt": "Charging sessions and battery behaviour across vehicles."
+          "alt": "Charging sessions and battery behavior across vehicles."
         },
         {
           "label": "Battery Passport",
@@ -419,9 +409,9 @@
         {
           "label": "Fleet Sage",
           "title": "Fleet Sage",
-          "description": "Ask about your fleet in plain language: where utilisation is slipping, which vehicles need service, which drivers need coaching.",
+          "description": "Ask about your fleet in plain language: where utilization is slipping, which vehicles need service, which drivers need coaching.",
           "asset": "interfaces/sage/fleet-sage.webp",
-          "alt": "Fleet Sage answering questions about fleet utilisation, service and drivers.",
+          "alt": "Fleet Sage answering questions about fleet utilization, service and drivers.",
           "link": {
             "href": "/platform/sage-ai",
             "label": "Learn about Sage AI"
@@ -442,12 +432,12 @@
               "description": "Tracks fuel used and fuel efficiency per vehicle, flags sudden fuel drops and excess idling, and shows where to save."
             },
             {
-              "title": "Driver Behaviour Agent",
+              "title": "Driver Behavior Agent",
               "description": "Watches harsh braking, harsh acceleration and speeding, scores each driver and sets coaching priorities."
             },
             {
-              "title": "Vehicle Utilisation Agent",
-              "description": "Finds vehicles that sit idle or run under capacity, and recommends where to reassign them to raise fleet utilisation."
+              "title": "Vehicle Utilization Agent",
+              "description": "Finds vehicles that sit idle or run under capacity, and recommends where to reassign them to raise fleet utilization."
             },
             {
               "title": "Maintenance Agent",
@@ -537,7 +527,7 @@
         {
           "label": "Connected App",
           "title": "Connected App",
-          "description": "Launch a customer app quickly with remote controls, geofencing, safety alerts and personalised services that earn subscription revenue.",
+          "description": "Launch a customer app quickly with remote controls, geofencing, safety alerts and personalized services that earn subscription revenue.",
           "asset": "interfaces/products/customer-mobile-app.webp",
           "alt": "Two mobile screens show driving insights and the vehicle’s location."
         },
@@ -549,15 +539,6 @@
           "alt": "Predicted failure risk with battery voltage, temperature and trip history."
         },
         {
-          "label": "Connected Vehicle Service",
-          "title": "Connected Vehicle Service",
-          "description": "Connect live vehicle health data with dealer operations to book appointments automatically, ensure parts are available and keep customers informed.",
-          "comingSoon": true,
-          "mediaText": "Coming soon. Are you ready? Stay tuned!",
-          "asset": "interfaces/concepts/connected-vehicle-service.webp",
-          "alt": "A vehicle linked to a service appointment on a calendar."
-        },
-        {
           "label": "Connected Test Drive",
           "title": "Connected Test Drive",
           "description": "Show prospective buyers how they drove, which features they used and what ownership would cost, from the test drive itself.",
@@ -566,29 +547,11 @@
           "alt": "A car tracing a driving route past marked checkpoints."
         },
         {
-          "label": "Connected Garages",
-          "title": "Connected Garages",
-          "description": "Prepare vehicle health reports, forecast parts and plan repairs, so garages diagnose faster and order parts before the vehicle arrives.",
-          "comingSoon": true,
-          "mediaText": "Coming soon. Are you ready? Stay tuned!",
-          "asset": "interfaces/concepts/connected-garages.webp",
-          "alt": "A car on a garage lift beside a diagnostic display."
-        },
-        {
           "label": "Driver Coaching",
           "title": "Driver Coaching",
           "description": "Tailor tips and feature tutorials to how each person drives, so owners discover features and drive more safely.",
           "asset": "interfaces/solutions/driver-coaching.webp",
           "alt": "A driving leaderboard and a chart showing one driver’s scores across several behaviors."
-        },
-        {
-          "label": "Voice of Customer",
-          "title": "Voice of Customer",
-          "description": "Link customer feedback to vehicle data to see where to improve and how campaigns change behaviour.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/voice-of-customer.webp",
-          "alt": "A voice waveform connected to a vehicle profile."
         }
       ]
     },
@@ -618,7 +581,7 @@
               "label": "Customers"
             },
             {
-              "value": "4",
+              "value": "3",
               "label": "Continents"
             }
           ]
@@ -674,15 +637,6 @@
           "alt": "A vehicle’s location and fleet record alongside emissions, safety and operating hours checks."
         },
         {
-          "label": "Streamlined Recall",
-          "title": "Streamlined Recall",
-          "description": "Use component and manufacturing records to identify the vehicles affected by a defect and target recalls more precisely.",
-          "comingSoon": true,
-          "mediaText": "Coming soon. Are you ready? Stay tuned!",
-          "asset": "interfaces/concepts/streamlined-recall.webp",
-          "alt": "A brake component linked to the affected vehicles in a fleet."
-        },
-        {
           "label": "Emission Analytics",
           "title": "Emission Analytics",
           "description": "Measure emissions in everyday driving. Use verified data to assess environmental impact, document compliance and guide carbon reduction programs.",
@@ -716,7 +670,7 @@
               "label": "Customers"
             },
             {
-              "value": "4",
+              "value": "3",
               "label": "Continents"
             }
           ]

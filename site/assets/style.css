@@ -364,7 +364,7 @@ footer .round:hover {
 .symbol {
   width: 30px;
   height: 28px;
-  object-fit: fill;
+  object-fit: contain;
 }
 .brand span {
   position: relative;

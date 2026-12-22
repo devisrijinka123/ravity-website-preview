@@ -1534,7 +1534,7 @@
     function draw() {
       const v = vehicles[vehicle]
       controls.innerHTML =
-        '<span class="m-filter muted">Nagpur fleet</span>' +
+        '<span class="m-filter muted">North fleet</span>' +
         segment(
           'vehicle',
           vehicles.map((x) => 'VH ' + x.id),
@@ -1568,7 +1568,7 @@
         '<b>Vehicle ' + v.id + '</b><span>' + v.location + '</span><span>' + v.status + '</span>',
       )
       aside.innerHTML =
-        heading('Operating checks', 'TATA · BS VI') +
+        heading('Operating checks', 'DIESEL · BS VI') +
         '<div class="m-record"><span class="m-label">Fleet record · ' +
         v.id +
         '</span><h4>' +

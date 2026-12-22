@@ -163,11 +163,11 @@
     const list = [
       ['07', 'En route', 'HSR Layout', 38, 68, 118, 'Oil service', '1,420 km left'],
       ['12', 'Service due', 'Koramangala', 0, 31, 82, 'Oil service', 'Due today'],
-      ['16', 'En route', 'Indiranagar', 42, 54, 165, 'Tyre inspection', '800 km left'],
+      ['16', 'En route', 'Indiranagar', 42, 54, 165, 'Tire inspection', '800 km left'],
       ['21', 'Parked', 'Bellandur', 0, 72, 56, 'Battery check', '1,750 km left'],
       ['29', 'En route', 'Jayanagar', 52, 42, 94, 'Oil service', '940 km left'],
       ['34', 'Parked', 'Domlur', 0, 91, 102, 'Brake inspection', '2,300 km left'],
-      ['41', 'En route', 'Marathahalli', 34, 39, 126, 'Tyre inspection', '590 km left'],
+      ['41', 'En route', 'Marathahalli', 34, 39, 126, 'Tire inspection', '590 km left'],
       ['58', 'Parked', 'Whitefield', 0, 77, 62, 'Oil service', '1,020 km left'],
     ]
     const status = ['All', 'En route', 'Parked', 'Service due']

@@ -717,7 +717,7 @@ button .caption{display:block}
         toggle(
           'units',
           'Miles',
-          s.miles ? 'Distances in miles' : 'Distances in kilometres',
+          s.miles ? 'Distances in miles' : 'Distances in kilometers',
           s.miles,
           'map',
         ) +

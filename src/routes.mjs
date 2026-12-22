@@ -6,7 +6,7 @@ import { requestDemo } from './demo.mjs'
 import { detail } from './detail.mjs'
 function privacy() {
   const body = fs.readFileSync(new URL('./content/privacy.html', import.meta.url), 'utf8')
-  return `<div class="wrap legal spaced"><div>${label('Legal')}<h1>Privacy Policy</h1><p>Ravity Software Solutions Private Limited</p><p>Effective Date: February 10, 2022</p></div><div class="law">
+  return `<div class="wrap legal spaced"><div>${label('Legal')}<h1>Privacy Policy</h1><p>Ravity Software Solutions Private Limited</p><p>Effective Date: December 22, 2026</p></div><div class="law">
  <aside><details open><summary>Contents</summary>${list(Array.from(body.matchAll(/<h2 id="(.*?)">(.*?)<\/h2>/g)), (m) => `<a href="#${m[1]}">${m[2]}</a>`)}</details></aside>
  <article>${body}</article></div></div>`
 }
@@ -22,7 +22,7 @@ export function routes(page) {
   page(
     '/privacy-policy',
     'Privacy Policy',
-    'Ravity Software Solutions Private Limited privacy policy, effective February 10, 2022.',
+    'Ravity Software Solutions Private Limited privacy policy, effective December 22, 2026.',
     privacy(),
   )
   page(

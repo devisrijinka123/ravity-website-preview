@@ -127,7 +127,8 @@ footer .kicker,
 
 /* ---------- Numbers: gradient figures as in the corporate deck ---------- */
 .stats b {
-  display: inline-block;
+  display: block;
+  width: fit-content;
   font-weight: 750;
   background: var(--grad);
   -webkit-background-clip: text;

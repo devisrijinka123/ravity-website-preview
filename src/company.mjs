@@ -13,6 +13,7 @@ function hero(data, careers) {
       <h1>${esc(title)}</h1>
       <p>${esc(description)}</p>
       <div class="co-actions">
+        ${careers ? link('#apply', esc(data.apply.button), 'btn', 'down') : ''}
         ${link(copy.href, esc(copy.button), careers ? 'ghost' : 'btn', 'down')}
       </div>
     </div>
@@ -114,17 +115,8 @@ function about(data) {
   )
 }
 
-function opening(job) {
-  const paragraphs = job.description.split(/ (?=You’ll need |We’re looking for )/)
-  return `<article class="co-role">
-    <h3>${esc(job.title)}</h3>
-    <div>${list(paragraphs, (text) => `<p>${esc(text)}</p>`)}</div>
-    <a class="co-apply" href="${esc(job.href)}" aria-label="${esc(job.button)} for ${esc(job.title)}">${esc(job.button)}${icon('ne')}</a>
-  </article>`
-}
-
 function careers(data) {
-  const { culture } = data
+  const { culture, apply } = data
   return (
     hero(data, true) +
     `
@@ -144,6 +136,10 @@ function careers(data) {
         )}
       </div>
     </div>
+  </section>
+  <section class="wrap co-apply-now spaced" id="apply">
+    ${intro('Careers', apply.title, apply.description)}
+    ${link(apply.href, esc(apply.button), 'btn')}
   </section>`
   )
 }

@@ -54,9 +54,9 @@ test('Every product demo includes working app controls and a separate full-scree
       placements++
     }
   }
-  assert.equal(families.size, 10)
-  assert.equal(scenes.size, 40)
-  assert.equal(placements, 59)
+  assert.equal(families.size, 9)
+  assert.equal(scenes.size, 35)
+  assert.equal(placements, 56)
 })
 
 test('Every interactive interface asset maps to an app, including the shared solution previews', async () => {

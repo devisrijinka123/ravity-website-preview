@@ -39,7 +39,7 @@ export const footer = () => `<footer class="site-end"><div class="wrap">
     </div>
   </nav>
   <div class="end-contact">
-    <div class="end-email"><h3>Contact</h3><a href="mailto:sales@ravity.io">sales@ravity.io</a></div>
+    <div class="end-email"><h3>Contact</h3><a href="mailto:sales@ravity.io">sales@ravity.io</a><a href="https://www.linkedin.com/company/89677852/" target="_blank" rel="noopener" aria-label="Ravity on LinkedIn">LinkedIn ${icon('ne', 15)}</a></div>
     ${list(offices, office)}
     <a class="round" href="#top" aria-label="Back to top">${icon('up')}</a>
   </div>

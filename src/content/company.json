@@ -28,7 +28,8 @@
         {
           "year": "2022",
           "details": [
-            "Ravity was founded."
+            "Ravity founded",
+            "Bengaluru, India"
           ]
         },
         {
@@ -43,8 +44,8 @@
           "year": "2024",
           "details": [
             "Predictive Maintenance",
-            "Maruti and Innovate UK",
-            "4+ continents"
+            "Maruti, with support from Innovate UK",
+            "India, Africa, the UK and Europe"
           ]
         },
         {
@@ -52,6 +53,13 @@
           "details": [
             "Sage AI and Agents of Mobility",
             "MG"
+          ]
+        },
+        {
+          "year": "2026",
+          "details": [
+            "Action Centre and AI Root Cause Analysis",
+            "Recommendations and next steps"
           ]
         }
       ]
@@ -99,11 +107,11 @@
             "name": "Vikas Rungta",
             "role": "Co-Founder & CEO",
             "image": "team/vikas-rungta.webp",
-            "company": "Ravity Software Solutions Pvt. Limited",
+            "company": "Ravity Software Solutions Private Limited",
             "details": [
               "Co-Founder",
               "CEO",
-              "Connected Mobility",
+              "Connected mobility",
               "AI & Fleet Tech"
             ]
           }
@@ -112,11 +120,6 @@
       "team": {
         "title": "Our team",
         "items": [
-          {
-            "name": "Vikas Rungta",
-            "role": "Co-Founder & CEO",
-            "image": "team/vikas-rungta.webp"
-          },
           {
             "name": "Ananth Ram",
             "role": "Co-Founder & VP Engineering",
@@ -129,17 +132,17 @@
           },
           {
             "name": "Vipul Nair",
-            "role": "Vice President - Sales and Partnerships",
+            "role": "VP Sales and Partnerships",
             "image": "team/vipul-nair.webp"
           },
           {
             "name": "Abirami NG",
-            "role": "Sr Data Engineer",
+            "role": "Senior Data Engineer",
             "image": "team/abirami-ng.webp"
           },
           {
             "name": "Anita Igal",
-            "role": "Sr Data Engineer",
+            "role": "Senior Data Engineer",
             "image": "team/anita-igal.webp"
           },
           {
@@ -153,7 +156,7 @@
             "image": "team/ansuman-kumar.webp"
           },
           {
-            "name": "C Adarsh",
+            "name": "C Adharsh",
             "role": "Data Engineer",
             "image": "team/c-adarsh.webp"
           },
@@ -204,12 +207,12 @@
           },
           {
             "name": "Nikhil Joshi",
-            "role": "Associate DevOps",
+            "role": "Associate DevOps Engineer",
             "image": "team/nikhil-joshi.webp"
           },
           {
             "name": "Adithya Suresh",
-            "role": "Sr DevOps Engineer",
+            "role": "Senior DevOps Engineer",
             "image": "team/adithya-suresh.webp"
           },
           {
@@ -235,7 +238,7 @@
         ]
       },
       "button": "Join Our Team",
-      "href": "/company/join-Our-team"
+      "href": "/company/careers"
     },
     "results": {
       "title": "Results for our customers",
@@ -249,30 +252,13 @@
     },
     "awards": true
   },
-  "join-Our-team": {
+  "careers": {
     "name": "Join Our Team",
     "hero": {
       "title": "Build the future of connected mobility",
       "description": "At Ravity, we build AI and data technology that shapes how millions of people travel. We value fresh ideas, technical excellence and solving complex problems together.",
       "button": "Explore our culture",
       "href": "#culture"
-    },
-    "openings": {
-      "title": "Current openings",
-      "items": [
-        {
-          "title": "Sales Leader – Connected Mobility Solutions",
-          "description": "Lead the full sales cycle, from prospecting to closing deals. Pitch to senior executives and grow revenue for our AI products across India, Europe, the UK and Africa. You’ll need an MBA, an engineering background, 3+ years in B2B sales and experience working with OEMs or mobility companies. Experience in SaaS, IoT or telematics is preferred.",
-          "button": "Apply now",
-          "href": "mailto:careers@ravity.io?subject=Application%20for%20Job&body=Dear%20HR%2C%0A%0AI%20am%20interested%20in%20applying%20for%20the%20job."
-        },
-        {
-          "title": "Junior Scrum Master and Jira Coordinator",
-          "description": "Facilitate sprints, manage Jira and coordinate work across the team. You’ll work closely with the Product Manager as you prepare to lead Agile delivery independently. We’re looking for Scrum and Jira certifications, 1–1.5 years of Agile experience and strong communication skills.",
-          "button": "Apply now",
-          "href": "mailto:careers@ravity.io?subject=Application%20for%20Job&body=Dear%20HR%2C%0A%0AI%20am%20interested%20in%20applying%20for%20the%20job."
-        }
-      ]
     },
     "culture": {
       "title": "Life at Ravity",
@@ -321,6 +307,12 @@
           "height": 512
         }
       ]
+    },
+    "apply": {
+      "title": "Work with us",
+      "description": "We don’t have any openings right now, but you can send us your CV for future roles.",
+      "button": "Email your CV",
+      "href": "mailto:careers@ravity.io?subject=Job%20application"
     }
   }
 }

@@ -8,9 +8,42 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/company/join-Our-team",
+      "destination": "/company/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/company/join-Our-team/",
+      "destination": "/company/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/company/join-our-team",
+      "destination": "/company/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/company/join-our-team/",
+      "destination": "/company/careers/",
+      "permanent": true
+    },
+    {
+      "source": "/Press_Release_Maruti_Suzuki_invests_in_connected_mobility_intelligence_based_startup.pdf",
+      "destination": "/assets/maruti-suzuki-investment.pdf",
+      "permanent": true
     }
   ]
 }

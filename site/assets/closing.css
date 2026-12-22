@@ -183,6 +183,11 @@
 .end-contact .end-email a {
   color: var(--muted);
 }
+.end-email a + a {
+  display: block;
+  width: fit-content;
+  margin-top: 0.75em;
+}
 .end-legal {
   display: flex;
   align-items: center;

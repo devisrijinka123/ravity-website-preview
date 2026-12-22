@@ -107,7 +107,7 @@ const clientQuotes = [
   {
     quote:
       'Their Platform capability to ingest data at scale and provide industry focused insight is amazing.',
-    author: 'Quality Head',
+    author: 'Head of Quality, Global OEM',
   },
   {
     quote:
@@ -124,7 +124,7 @@ export function home() {
     solutions() +
     `<section class="wrap home-numbers">${stats([
       { value: '1 Million+', label: 'Predictions daily' },
-      { value: '1 Billion+', label: 'Trips analyzed daily' },
+      { value: '10 Million+', label: 'Trips analyzed daily' },
     ])}</section>` +
     quotes(clientQuotes, 'Customer stories') +
     cta()

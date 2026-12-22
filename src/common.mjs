@@ -49,7 +49,7 @@ export const nav = [
     'company',
     [
       ['About us', 'about-us', 'glacier'],
-      ['Join our team', 'join-Our-team', 'journey'],
+      ['Join our team', 'careers', 'journey'],
     ],
   ],
 ]
@@ -119,7 +119,7 @@ export function header(route) {
  <div hidden class="submenu" id="nav-${path}"><div class="wrap">
  <div class="menu-lead">${label(name)}<p>${{ product: 'Put vehicle data to work.', solution: 'Built for your team.', company: 'Meet Ravity.', platform: 'From signals to decisions.' }[path]}</p></div>
  <div class="menu-links">${groupLinks(path, items, true)}</div>
- <a class="menu-thumbnail" href="${path == 'company' ? '/company/join-Our-team' : '/customers'}">${img({ product: 'traffic', solution: 'basalt', company: 'journey', platform: 'junction' }[path])}<span>${path == 'company' ? 'Careers' : 'Customer stories'} ${icon('ne', 16)}</span></a>
+ <a class="menu-thumbnail" href="/customers">${img({ product: 'traffic', solution: 'basalt', company: 'journey', platform: 'junction' }[path])}<span>Customer stories ${icon('ne', 16)}</span></a>
  </div></div></div>`,
  )}
  <div class="nav-mobile">${signIn}${demo('btn dark-btn')}</div>

@@ -3,7 +3,7 @@ import { routes } from './routes.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { header, footer, esc } from './common.mjs'
+import { header, footer, esc, label, link } from './common.mjs'
 import { home } from './home.mjs'
 const base = fileURLToPath(new URL('../site/', import.meta.url))
 const pages = []
@@ -47,6 +47,21 @@ page(
   'overlay home',
 )
 routes(page)
+// Vercel serves this for any unknown address, so its links start from the site root.
+fs.writeFileSync(
+  base + '404.html',
+  `<!DOCTYPE html>
+<html lang="en" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Ravity</title><meta name="robots" content="noindex">
+<link rel="icon" href="/assets/RavityLogo.png">
+<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/company.css"><link rel="stylesheet" href="/assets/closing.css">
+<script src="/assets/main.js" defer></script>
+<link rel="stylesheet" href="/assets/ravity-theme.css">
+</head><body>${header('/404')}
+<main id="main"><section class="wrap lost">${label('404')}<h1>Page not found</h1><p class="lede">This page may have moved or no longer exists.</p><p>${link('/', 'Go to the homepage')}</p></section></main>${footer()}
+</body></html>
+`.replace(/href="\/((?!assets\/)[^"#]+)"/g, 'href="/$1/"'),
+)
 // Data Monetization is now part of Customer Experience. Keep the old address working.
 {
   const target = '/product/customer-experience/'

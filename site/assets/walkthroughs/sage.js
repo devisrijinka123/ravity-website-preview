@@ -234,13 +234,13 @@ pre{color:#ffd8e8;font:400 20px/1.58 Plex,monospace;letter-spacing:-.025em;margi
     ['U0155', 318],
   ]
   const models = [
-    ['Brezza Smart Hybrid ZXI+', 52, 53.2],
-    ['Grand Vitara IE Strong Hybrid Alpha', 62, 53],
-    ['XL6 Smart Hybrid Alpha', 31, 52],
-    ['XL6 Zeta', 14, 50],
-    ['Grand Vitara Strong Hybrid Alpha', 85, 50],
+    ['Model A', 52, 53.2],
+    ['Model B', 62, 53],
+    ['Model C', 31, 52],
+    ['Model D', 14, 50],
+    ['Model E', 85, 50],
   ]
-  const fleets = ['VALCODE', 'Babel trans', 'STB BETON', 'Internal']
+  const fleets = ['East Fleet', 'South Fleet', 'West Fleet', 'Internal']
   const systems = { U: 'Network', B: 'Body', C: 'Chassis' }
   const metrics = [
     [
@@ -275,9 +275,9 @@ pre{color:#ffd8e8;font:400 20px/1.58 Plex,monospace;letter-spacing:-.025em;margi
       'Green driving score',
       'Driving',
       [
-        ['Nagpur Fleet', 1],
-        ['VALCODE', 2],
-        ['Babel trans', 3],
+        ['North Fleet', 1],
+        ['East Fleet', 2],
+        ['South Fleet', 3],
       ],
       'rank',
     ],
@@ -553,7 +553,7 @@ pre{color:#ffd8e8;font:400 20px/1.58 Plex,monospace;letter-spacing:-.025em;margi
       return {
         title: compact || portrait ? 'By model' : 'Model comparison',
         tools: filter('Compare model variants by', ['Codes per vehicle', 'Vehicle count'], mode),
-        answer: `<p>The <strong>${model}</strong> averaged <strong>${rate} codes</strong> per vehicle across ${vehicles} vehicles.</p><p>The five variants shown range from 50 to 53.2 codes per vehicle.</p>`,
+        answer: `<p><strong>${model}</strong> averaged <strong>${rate} codes</strong> per vehicle across ${vehicles} vehicles.</p><p>The five variants shown range from 50 to 53.2 codes per vehicle.</p>`,
         metrics: stat(vehicles, 'Vehicles in this group') + stat(rate, 'Codes per vehicle'),
         summary: `${model} · ${vehicles} vehicles · ${rate} codes per vehicle`,
         labels: ['Model variant', mode ? 'Vehicles' : 'Codes per vehicle'],

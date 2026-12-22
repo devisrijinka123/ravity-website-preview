@@ -28,7 +28,7 @@
       view: 1,
       x: 56,
       y: 67,
-      note: 'Look for scuffs on the rim and cuts in the tyre sidewall.',
+      note: 'Look for scuffs on the rim and cuts in the tire sidewall.',
     },
   ]
   const views = ['Rear view', 'Left side']

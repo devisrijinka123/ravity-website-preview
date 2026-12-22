@@ -198,6 +198,9 @@
   margin-top: 18px;
   font-size: clamp(16px, 1.19vw, 22px);
 }
+.features .feature-copy .text-link + .text-link {
+  margin-left: 22px;
+}
 .features .screen {
   min-width: 0;
 }

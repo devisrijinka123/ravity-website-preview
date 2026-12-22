@@ -166,7 +166,7 @@
 
   function twin({ body, controls, key, interact, base }) {
     const ev = key === 'battery-charging'
-    const steps = ev ? ['Battery', 'Charging', 'Drive unit'] : ['Powertrain', 'Electrical', 'Tyres']
+    const steps = ev ? ['Battery', 'Charging', 'Drive unit'] : ['Powertrain', 'Electrical', 'Tires']
     const profiles = ev
       ? [
           {
@@ -238,7 +238,7 @@
           },
           {
             unit: ' psi',
-            metric: 'Front tyre pressure',
+            metric: 'Front tire pressure',
             series: [32.5, 32.7, 32.9, 33, 33.2, 33.1, 33.4, 33.5, 33.4, 33.3, 33.6, 33.4],
             range: [30, 36],
             xy: [62, 70],

@@ -55,16 +55,6 @@
           "description": "Map the relationships between vehicles and their components. Find parts to reuse across vehicle generations and trace quality issues to their source.",
           "asset": "interfaces/solutions/bill-of-materials-analytics.webp",
           "alt": "A network diagram showing how vehicle components relate to one another."
-        },
-        {
-          "label": "Component Performance",
-          "anchor": "component-performance",
-          "title": "Component Performance",
-          "description": "Compare how parts perform across vehicle platforms to refine specifications and identify components to standardize.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/component-performance.webp",
-          "alt": "A 3D brake assembly with a slotted rotor, red caliper, axle, bearings and mounting bolts."
         }
       ]
     },
@@ -73,11 +63,6 @@
       "items": [
         {
           "type": "image"
-        },
-        {
-          "type": "quote",
-          "quote": "Ravity's emission analytics platform has transformed our programs to deliver tangible reductions and focus on what matters the most. We're now able to demonstrate real progress with authenticated data.",
-          "author": "Program Manager, UK Innovate"
         },
         {
           "type": "story",
@@ -95,7 +80,7 @@
               "label": "Predictions daily"
             },
             {
-              "value": "1 Billion+",
+              "value": "10 Million+",
               "label": "Trips analyzed daily"
             }
           ]
@@ -148,28 +133,10 @@
         {
           "label": "Test Drive Analytics",
           "title": "Test Drive Analytics",
-          "description": "Use test drive patterns to create personalized reports on total cost of ownership and lifetime value. These reports can increase conversion rates by approximately 10%.",
+          "description": "Use test drive patterns to create personalized reports on total cost of ownership and lifetime value. Give prospects a clearer view of the vehicle that fits them.",
           "diagram": true,
           "alt": "A car tracing a driving route past marked checkpoints.",
           "asset": "interfaces/concepts/test-drive-analytics.webp"
-        },
-        {
-          "label": "Connected Garage",
-          "title": "Connected Garage",
-          "description": "Use EV data from vehicle manufacturers to generate health reports and service recommendations. Garages can diagnose, repair and service vehicles more efficiently.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/connected-garage.webp",
-          "alt": "An electric vehicle plugged into a charger in a service bay."
-        },
-        {
-          "label": "Voice of Customer",
-          "title": "Voice of Customer",
-          "description": "Connect feedback from different customer interactions with vehicle data. Identify where to improve and measure how campaigns affect customer behavior and sentiment.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/voice-of-customer.webp",
-          "alt": "A voice waveform connected to a vehicle profile."
         }
       ]
     },
@@ -189,7 +156,7 @@
               "label": "Predictions daily"
             },
             {
-              "value": "1 Billion+",
+              "value": "10 Million+",
               "label": "Trips analyzed daily"
             }
           ]
@@ -244,11 +211,11 @@
       "description": "Ravity analyzes connected vehicle data to help teams anticipate what each owner needs, tailor service and build lasting relationships.",
       "tabs": [
         {
-          "label": "Usage-Based Insurance",
-          "title": "Usage-Based Insurance",
-          "description": "Use driving behavior and vehicle usage data to develop insurance partnerships. Risk-based pricing, subscriptions and additional insurance products can create new revenue streams.",
-          "asset": "interfaces/solutions/usage-based-insurance.webp",
-          "alt": "Monthly driving behavior and trip history alongside a driver’s risk score."
+          "label": "Predictive Service",
+          "title": "Predictive Service",
+          "description": "Detect problems in vehicle performance data and contact owners before a breakdown.",
+          "asset": "interfaces/products/predictive-intelligence.webp",
+          "alt": "Predicted failure risk with battery voltage, temperature and trip history."
         },
         {
           "label": "Driver Coaching",
@@ -258,13 +225,11 @@
           "alt": "A driving leaderboard and a chart showing one driver’s scores across several behaviors."
         },
         {
-          "label": "Vehicle Service",
-          "title": "Vehicle Service",
-          "description": "Plan service around past and expected vehicle use to control costs and keep vehicles in operation.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/vehicle-service.webp",
-          "alt": "A spanner forms the needle of a service gauge above a car."
+          "label": "AI Root Cause Analysis",
+          "title": "AI Root Cause Analysis",
+          "description": "Link warranty claims and job cards to the vehicle’s own data to find why failures keep recurring: which component, which conditions and which vehicles share the pattern.",
+          "asset": "interfaces/solutions/bill-of-materials-analytics.webp",
+          "alt": "Components linked to the vehicles and failures they affect."
         }
       ]
     },
@@ -468,7 +433,7 @@
         },
         {
           "type": "quote",
-          "quote": "Ravity platform in PoC delivered use cases and outcomes which we had failed to achieve working with Global service providers. Their platform capability to ingest data at scale and provide industry focused insight is amazing.",
+          "quote": "Ravity's platform delivered use cases and outcomes which we had failed to achieve working with industry leader service providers. Their platform capability to ingest data at scale and provide industry-focused insight is amazing.",
           "author": "Head of Quality, Global OEM"
         }
       ]
@@ -484,7 +449,7 @@
     "name": "Regulatory & Sustainability",
     "hero": {
       "title": "Measure sustainability across the vehicle lifecycle",
-      "description": "Track vehicle approvals, emissions and materials throughout a vehicle’s life. Give regulators a clear record of compliance."
+      "description": "Track emissions, batteries and materials throughout a vehicle’s life. Give regulators a clear record of compliance."
     },
     "challenges": {
       "title": "The challenge of proving progress",
@@ -517,15 +482,6 @@
           "alt": "A battery pack with one module selected, its latest capacity reading and a timeline of lifecycle events."
         },
         {
-          "label": "Homologation Compliance",
-          "title": "Homologation Compliance",
-          "description": "Manage certification data and regulatory requirements across markets. Automate reporting to simplify vehicle certification.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/homologation-compliance.webp",
-          "alt": "A vehicle certification sheet with side and front elevations and a verification seal."
-        },
-        {
           "label": "Carbon Footprint",
           "title": "Carbon Footprint",
           "description": "Measure actual vehicle emissions and energy consumption across operations. Find opportunities to reduce both and use verified data in sustainability reports.",
@@ -533,13 +489,11 @@
           "alt": "A vehicle leaves a trail of emissions readings on a forest road."
         },
         {
-          "label": "Circular Economy",
-          "title": "Circular Economy",
-          "description": "Automate compliance monitoring and reporting to meet regulatory requirements and simplify recall management.",
-          "comingSoon": true,
-          "mediaText": "Coming soon",
-          "asset": "interfaces/concepts/circular-economy.webp",
-          "alt": "Three looping arrows surround an exploded electric vehicle battery pack."
+          "label": "Emission Analytics",
+          "title": "Emission Analytics",
+          "description": "Measure emissions in everyday driving. Use verified data to assess environmental impact, document compliance and guide carbon reduction programs.",
+          "asset": "interfaces/products/emission-analytics.webp",
+          "alt": "A route map compares CO₂ emissions, distance, drive time and speed for two trips."
         }
       ]
     },
@@ -549,7 +503,7 @@
         {
           "type": "quote",
           "quote": "Ravity's emission analytics platform has transformed our programs to deliver tangible reductions and focus on what matters the most. We're now able to demonstrate real progress with authenticated data.",
-          "author": "Program Manager, UK Innovate"
+          "author": "Program Manager, Innovate UK"
         },
         {
           "type": "image"

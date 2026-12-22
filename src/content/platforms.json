@@ -277,22 +277,18 @@
           "label": "Trips analyzed daily"
         },
         {
-          "value": "50 Million+",
-          "label": "Predictive calculations performed daily"
+          "value": "1 Million+",
+          "label": "Predictions daily"
         },
         {
           "value": "50 Million+",
           "label": "Vehicle signals monitored"
-        },
-        {
-          "value": "100 Million+",
-          "label": "Machine learning models in production"
         }
       ],
       "quotes": [
         {
-          "quote": "Ravity's platform capability to ingest data at scale and provide industry-focused insights is amazing. We achieved outcomes we had failed to realize with much larger service providers.",
-          "author": "Quality Executive, Global OEM"
+          "quote": "Ravity's platform delivered use cases and outcomes which we had failed to achieve working with industry leader service providers. Their platform capability to ingest data at scale and provide industry-focused insight is amazing.",
+          "author": "Head of Quality, Global OEM"
         }
       ]
     },
@@ -308,7 +304,7 @@
     "name": "Sage AI",
     "hero": {
       "title": "Ask Sage AI about your vehicles",
-      "description": "Ask why a fault keeps recurring, how a design performs on the road or when a fleet needs maintenance. Sage AI uses vehicle data to help you decide what to do next.",
+      "description": "Ask why a fault keeps recurring, which vehicles need attention or when a fleet needs maintenance. Sage AI uses vehicle data to help you decide what to do next.",
       "cta": {
         "label": "Request Demo",
         "href": "/request-demo"
@@ -333,159 +329,21 @@
       ]
     },
     "suite": {
-      "title": "Sage AI for each team",
+      "title": "Sage AI for quality and fleet teams",
       "tabs": [
         {
           "title": "Quality Sage",
           "description": "Describe a quality issue in your own words. Quality Sage looks for recurring faults, helps identify the cause and suggests what to investigate next.",
-          "demo": {
-            "title": "DTC Specialist Agent",
-            "prompt": "What are the most occured DTC's over the time?",
-            "response": "The most occurred Diagnostic Trouble Codes (DTCs) over time are as follows:",
-            "chartTitle": "Top 10 Most Occurred DTCs",
-            "columns": [
-              "DTC Code",
-              "Occurrence Count"
-            ],
-            "rows": [
-              [
-                "U0100",
-                1017
-              ],
-              [
-                "U0151",
-                678
-              ],
-              [
-                "B1060",
-                603
-              ],
-              [
-                "U0401",
-                522
-              ],
-              [
-                "B150A",
-                506
-              ],
-              [
-                "C1175",
-                458
-              ],
-              [
-                "U0121",
-                424
-              ],
-              [
-                "U0140",
-                409
-              ],
-              [
-                "C1161",
-                377
-              ],
-              [
-                "U0155",
-                318
-              ]
-            ],
-            "summary": "The data reveals that the DTC U0100 is the most frequently occurring code with 1017 occurrences, followed by U0151 with 678 occurrences. These codes likely indicate recurring issues in the vehicle systems they are associated with. The top 5 DTCs account for a significant portion of the total occurrences, suggesting that these are critical areas to investigate for potential root causes and corrective actions. Additionally, the presence of both network-related (U-codes) and body-related (B-codes) faults highlights the need for a comprehensive diagnostic approach across multiple vehicle systems.",
-            "widgets": [
-              "Top 10 Most Frequent DTCs",
-              "Average DTCs Per Vehicle by Model Variant",
-              "Top ECUs by DTC Occurrence",
-              "DTCs Breakdown by Status",
-              "DTC Occurrence Trend Over Time",
-              "Average DTCs by Vehicle Model",
-              "Average DTCs by Car Type",
-              "DTC Occurrence Rate by Fuel Type",
-              "DTC Occurrence by Engine Type"
-            ]
-          },
           "label": "Quality Sage",
           "asset": "interfaces/sage/quality-sage.webp",
           "alt": "Quality Sage ranks the ten most frequent diagnostic trouble codes. U0100 leads with 1,017 occurrences."
         },
         {
-          "title": "Engineering Sage",
-          "description": "Ask how a design performs in real driving conditions. Engineering Sage helps you validate design choices and identify where to make improvements.",
-          "demo": {
-            "status": "Coming Soon",
-            "prompt": "Are you ready?",
-            "note": "Stay tuned!"
-          },
-          "label": "Engineering Sage",
-          "comingSoon": true,
-          "mediaText": "Coming soon. Are you ready? Stay tuned!",
-          "asset": "interfaces/sage/engineering-sage.webp",
-          "alt": "Engineering Sage compares how much energy vehicles use on the road and on the test track."
-        },
-        {
           "title": "Fleet Sage",
           "description": "Compare vehicle performance across your fleet. Ask Fleet Sage where you could improve utilization or adjust maintenance plans.",
-          "demo": {
-            "title": "Fleet_Analysis",
-            "prompt": "Can you provide me with fleet names which consists of diseal vehicles",
-            "response": "Based on the provided data, the fleet names are as follows:",
-            "columns": [
-              "fleet_name"
-            ],
-            "rows": [
-              [
-                "VALCODE"
-              ],
-              [
-                "Babel trans"
-              ],
-              [
-                "STB BETON"
-              ],
-              [
-                "Internal"
-              ]
-            ],
-            "note": "However, the data does not specify which of these fleets consist of diesel vehicles. To answer the user's query, additional information about the fuel type of vehicles in each fleet is required.",
-            "summary": "The current dataset lists fleet names but lacks details about the fuel type of vehicles within these fleets. Without this information, it is not possible to determine which fleets consist of diesel vehicles. To proceed, data from the fleet_vehicles_agent collection, specifically the fuel_type attribute, should be queried to identify diesel vehicles and their associated fleets.",
-            "widgets": [
-              "45 total_vehicles",
-              "Average Speed by Region",
-              "Green Driving Score by Fleet",
-              "Fuel Rail Pressure by Fuel Type",
-              "Average Coolant Temperature by Fleet",
-              "Crash Events by Fleet"
-            ]
-          },
           "label": "Fleet Sage",
           "asset": "interfaces/sage/fleet-sage.webp",
-          "alt": "Fleet Sage ranks three fleets by green driving score. Nagpur Fleet ranks first."
-        },
-        {
-          "title": "Customer Sage",
-          "description": "Ask about customer behavior and preferences. Customer Sage helps you plan personalized campaigns and decide how to reach each audience.",
-          "demo": {
-            "status": "Coming Soon",
-            "prompt": "Are you ready?",
-            "note": "Stay tuned!"
-          },
-          "label": "Customer Sage",
-          "comingSoon": true,
-          "mediaText": "Coming soon. Are you ready? Stay tuned!",
-          "asset": "interfaces/sage/customer-sage.webp",
-          "alt": "Customer Sage compares the priorities of vehicle owners and prospective buyers."
-        },
-        {
-          "title": "Compliance Sage",
-          "description": "Ask how a regulation applies to your operations. Compliance Sage helps you understand the requirements and explore ways to meet them.",
-          "demo": {
-            "status": "Coming Soon",
-            "prompt": "Are you ready?",
-            "note": "Stay tuned!"
-          },
-          "label": "Compliance Sage",
-          "comingSoon": true,
-          "mediaText": "Coming soon. Are you ready? Stay tuned!",
-          "asset": "interfaces/sage/compliance-sage.webp",
-          "alt": "Compliance Sage compares open reviews for emissions, battery lifecycle, approvals and materials across two fleets."
+          "alt": "Fleet Sage ranks three fleets by green driving score. North Fleet ranks first."
         }
       ]
     },
@@ -501,7 +359,7 @@
           "label": "Faster time-to-market for new models"
         },
         {
-          "value": "40%",
+          "value": "20%+",
           "label": "Reduction in warranty costs"
         }
       ],
@@ -560,7 +418,7 @@
           "outcomesTitle": "Outcomes",
           "outcomes": [
             "Reduce warranty costs by more than 20%",
-            "Cut the time to respond to field issues from months to hours",
+            "Cut the time to respond to field issues from months to days",
             "Predict quality issues and act before failures occur",
             "Identify which quality issues need attention"
           ],
@@ -578,7 +436,7 @@
               "description": "Predicts how changes to parts could affect vehicle quality"
             },
             {
-              "title": "DTC Analytics",
+              "title": "DTC Intelligence",
               "description": "Identifies patterns in fault codes to help prevent recalls"
             },
             {
@@ -628,24 +486,20 @@
           ],
           "agents": [
             {
-              "title": "Fleet Optimization Agent",
-              "description": "Automatically assigns fleet resources where they’re needed"
+              "title": "Fuel Agent",
+              "description": "Tracks fuel use and efficiency, and flags sudden fuel drops and excess idling"
             },
             {
               "title": "Driver Behavior Agent",
-              "description": "Recommends safer, more sustainable driving practices"
+              "description": "Scores each driver on harsh braking, acceleration and speeding, and sets coaching priorities"
             },
             {
-              "title": "Predictive Maintenance Agent",
-              "description": "Predicts failures and schedules maintenance"
+              "title": "Vehicle Utilization Agent",
+              "description": "Finds idle or underused vehicles and recommends where to reassign them"
             },
             {
-              "title": "Fuel Management Agent",
-              "description": "Analyzes fuel consumption and suggests ways to reduce it"
-            },
-            {
-              "title": "Fleet Health Agent",
-              "description": "Uses real-world vehicle data to identify fleet improvements sooner"
+              "title": "Maintenance Agent",
+              "description": "Reads fault codes and vehicle health, predicts failures and schedules service"
             }
           ],
           "label": "Fleet Agent"
@@ -682,22 +536,18 @@
           "label": "Vehicles powered by Ravity Agents"
         },
         {
-          "value": "5+",
+          "value": "3",
           "label": "Continents with deployments"
         },
         {
-          "value": "40%",
+          "value": "20%+",
           "label": "Reduction in warranty costs"
         }
       ],
       "quotes": [
         {
-          "quote": "Ravity's Predictive Failure Agent helped us identify component issues for aftermarket weeks before they occurred, enabling proactive interventions that reduced warranty claims significantly.",
-          "author": "VP of Engineering, Global OEM"
-        },
-        {
           "quote": "When you can predict fleet maintenance needs with 95% accuracy, you don't just save costs—you completely transform operations.",
-          "author": "Fleet Operations Director, Major Logistics Company"
+          "author": "Fleet Operations Director, Global Logistics Leader"
         }
       ]
     },

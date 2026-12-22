@@ -1,6 +1,5 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
 import { orbitAt, period, resumeAt, separationAt } from '../src/assembly/motion.mjs'
 
 test('The brake model opens, holds, reverses and reassembles in one continuous take', () => {
@@ -37,16 +36,4 @@ test('Auto can resume from every slider position with no jump', () => {
     const restored = separationAt(resumeAt(position))
     assert.ok(Math.abs(restored - position) < 1e-9)
   }
-})
-
-test('Component Performance links to an interactive scene with a local fallback', () => {
-  const html = readFileSync(
-    new URL('../site/solution/vehicle-engineering/index.html', import.meta.url),
-    'utf8',
-  )
-  assert.match(html, /id="component-performance"/)
-  assert.match(html, /data-walkthrough="assembly" data-scene="component-performance"/)
-  assert.match(html, /Open Component Performance in full screen/)
-  assert.match(html, /Drag to rotate/)
-  assert.ok(readFileSync(new URL('../site/assets/walkthroughs/brake-poses.webp', import.meta.url)).length > 0)
 })
